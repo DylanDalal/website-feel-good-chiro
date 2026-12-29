@@ -24,6 +24,8 @@ export const metadata: Metadata = {
     'Tampa chiropractor Dr. Frankie Amarillas: chiropractic care, acupuncture, Cox decompression, and sports rehab on Ehrlich Road. Se habla español. 813-962-2489.',
   icons: { icon: '/favicon.png', apple: '/favicon.png' },
   robots: { index: true, follow: true },
+  // Proves ownership to Google Search Console. Removing it ends access.
+  verification: { google: '7J3s7iIpcxODHFLmt_k6Owlp3rhYCGiJ46xdUnWOXvE' },
   openGraph: {
     siteName: site.name,
     type: 'website',
