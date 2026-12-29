@@ -5,11 +5,11 @@ import { BookButton, FAQ, VisitCTA } from '@/components/site-shell';
 import { site } from '@/lib/site';
 import { languageAlternates } from '@/lib/i18n';
 export const metadata = {
-  title: 'New Patients & First Visit | Tampa Chiropractor',
+  title: 'New Patients: Forms & Insurance',
   description:
     'Plan your first visit to Feel Good Chiropractic in Tampa. Find booking, patient forms, what to bring, insurance questions, and what to expect.',
   alternates: {
-    canonical: '/new-patients',
+    canonical: '/new-patients/',
     languages: languageAlternates('/new-patients'),
   },
 };

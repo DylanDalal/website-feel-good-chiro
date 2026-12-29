@@ -6,18 +6,18 @@ import { site } from '@/lib/site';
 import { languageAlternates } from '@/lib/i18n';
 import { ogImage } from '@/lib/seo';
 export const metadata = {
-  title: 'Primera Visita | Quiropráctico en Tampa',
+  title: 'Nuevos Pacientes y Primera Visita',
   description:
     'Qué esperar en su primera visita con el Dr. Frankie Amarillas en Tampa: formularios, examen y su plan de cuidado. Se habla español. Llame al 813-962-2489.',
   alternates: {
-    canonical: '/es/nuevos-pacientes',
+    canonical: '/es/nuevos-pacientes/',
     languages: languageAlternates('/es/nuevos-pacientes'),
   },
   openGraph: {
     title: 'Nuevos Pacientes | Feel Good Chiropractic Tampa',
     description:
       'Cómo es su primera visita a nuestra oficina quiropráctica en Tampa. Se habla español.',
-    url: '/es/nuevos-pacientes',
+    url: '/es/nuevos-pacientes/',
     locale: 'es_US',
     images: [ogImage],
   },
@@ -121,6 +121,41 @@ export default function NuevosPacientesEs() {
               </div>
             </li>
           </ol>
+        </div>
+      </section>
+      <section className="section" id="seguro">
+        <div className="container bio-grid">
+          <div>
+            <p className="eyebrow">Seguro y formas de pago</p>
+            <h2>
+              Cuentas claras
+              <br />
+              desde el principio.
+            </h2>
+          </div>
+          <div className="prose">
+            <p>
+              La oficina presenta reclamaciones primarias a Medicare, Florida
+              Blue y Cigna. Llame para confirmar la participación actual y su
+              plan específico antes de hacer la cita. Tenga a mano su tarjeta y
+              los datos de su plan.
+            </p>
+            <p>
+              Pregunte a su aseguradora por separado sobre los beneficios de
+              quiropráctica y de acupuntura. La red, los deducibles, los límites
+              de visitas, las referencias y los servicios cubiertos pueden
+              variar. Una cotización de beneficios no garantiza el pago.
+            </p>
+            <p>
+              Se aceptan las principales tarjetas de crédito, débito, efectivo y
+              cheques personales. ¿Paga por su cuenta? Pregunte por el costo del
+              examen y del tratamiento para conocer el siguiente paso antes de
+              empezar.
+            </p>
+            <a className="text-link" href={site.tel}>
+              Hable con la oficina · {site.phone} <ArrowUpRight size={18} />
+            </a>
+          </div>
         </div>
       </section>
       <section className="section faq-section">

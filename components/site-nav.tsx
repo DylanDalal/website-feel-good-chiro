@@ -3,15 +3,32 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useState } from 'react';
 import { ArrowUpRight } from 'lucide-react';
 import { activeFromPath, navLinks, navLinksEs } from '@/lib/nav';
-import { counterpart } from '@/lib/i18n';
+import { counterpart, withSlash } from '@/lib/i18n';
 import { site } from '@/lib/site';
 
-function useLocale() {
+export function useLocale() {
   // Static hosts serve /care from /care/index.html, so the browser can land on
   // /care/; route matching below expects no trailing slash.
   const pathname = usePathname().replace(/(.)\/+$/, '$1');
   const isEs = pathname === '/es' || pathname.startsWith('/es/');
   return { pathname, isEs, links: isEs ? navLinksEs : navLinks };
+}
+
+export function Brand() {
+  const { isEs } = useLocale();
+  return (
+    <a
+      className="brand"
+      href={isEs ? '/es/' : '/'}
+      aria-label={
+        isEs
+          ? 'Feel Good Chiropractic, página de inicio'
+          : 'Feel Good Chiropractic home'
+      }
+    >
+      feel good<span>CHIROPRACTIC</span>
+    </a>
+  );
 }
 
 export function SiteNav() {
@@ -81,7 +98,7 @@ export function SiteNav() {
     >
       {links.map((link, index) => (
         <a
-          href={link.href}
+          href={withSlash(link.href)}
           key={link.href}
           className={index === active ? 'is-active' : undefined}
           aria-current={
@@ -107,7 +124,7 @@ export function HeaderActions() {
     <div className="header-actions">
       <a
         className="lang-toggle"
-        href={other.href}
+        href={withSlash(other.href)}
         hrefLang={other.to}
         lang={other.to}
         aria-label={
@@ -133,12 +150,12 @@ export function HeaderActions() {
         </summary>
         <nav aria-label={isEs ? 'Navegación móvil' : 'Mobile navigation'}>
           {links.map((link) => (
-            <a href={link.href} key={link.href}>
+            <a href={withSlash(link.href)} key={link.href}>
               {link.label}
               <ArrowUpRight size={16} />
             </a>
           ))}
-          <a href={other.href} hrefLang={other.to} lang={other.to}>
+          <a href={withSlash(other.href)} hrefLang={other.to} lang={other.to}>
             {other.to === 'es' ? 'Español' : 'English'}
             <ArrowUpRight size={16} />
           </a>

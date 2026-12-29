@@ -62,9 +62,9 @@ for (const path of ['/not-a-real-page', '/articles/not-a-real-article']) {
     failures.push(`${path}: expected 404, got ${res?.status}`);
 }
 for (const [source, destination] of [
-  ['/forms-and-online-booking/', '/new-patients'],
-  ['/back-decompression/', '/cox-spinal-decompression'],
-  ['/headaches/', '/articles/headaches'],
+  ['/forms-and-online-booking/', '/new-patients/'],
+  ['/back-decompression/', '/cox-spinal-decompression/'],
+  ['/headaches/', '/articles/headaches/'],
 ]) {
   let current = source,
     valid = true;

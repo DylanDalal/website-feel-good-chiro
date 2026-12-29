@@ -9,14 +9,14 @@ export const metadata = {
   description:
     'Visite Feel Good Chiropractic en 5121 Ehrlich Road, Suite 109-A, Tampa, FL 33624. Se habla español. Llame al 813-962-2489 para citas, horario y direcciones.',
   alternates: {
-    canonical: '/es/visitanos',
+    canonical: '/es/visitanos/',
     languages: languageAlternates('/es/visitanos'),
   },
   openGraph: {
     title: 'Visítanos | Feel Good Chiropractic Tampa',
     description:
       'Dirección, horario y cómo llegar a nuestra oficina quiropráctica en Ehrlich Road, Tampa. Se habla español.',
-    url: '/es/visitanos',
+    url: '/es/visitanos/',
     locale: 'es_US',
     images: [ogImage],
   },
@@ -25,7 +25,7 @@ export default function VisitanosEs() {
   return (
     <main id="main" lang="es">
       <PageIntro
-        eyebrow="Ehrlich Road · Tampa, Florida"
+        eyebrow="Horario y dirección · Ehrlich Road, norte de Tampa"
         title="Su próximo buen día empieza aquí."
         text="Reserve en línea, o llámenos y con gusto le atendemos en español."
       >
@@ -139,7 +139,7 @@ export default function VisitanosEs() {
         <div className="container">
           <p className="eyebrow">¿Es nuevo por aquí?</p>
           <h2>Le ayudaremos a sentirse en casa.</h2>
-          <a className="text-link" href="/es/nuevos-pacientes">
+          <a className="text-link" href="/es/nuevos-pacientes/">
             Qué esperar en su primera visita <ArrowUpRight size={18} />
           </a>
         </div>

@@ -15,7 +15,12 @@ export const navLinksEs: NavLink[] = [
     sections: ['cuidado', 'servicios'],
   },
   {
-    label: 'Tu primera visita',
+    label: 'Dr. Frankie',
+    href: '/es/conozca-al-dr-frankie',
+    sections: ['doctor', 'condiciones'],
+  },
+  {
+    label: 'Su primera visita',
     href: '/es/nuevos-pacientes',
     sections: ['preguntas'],
   },

@@ -1,10 +1,12 @@
 import { PageIntro } from '@/components/content';
+import { ArrowUpRight } from 'lucide-react';
 import { VisitCTA } from '@/components/site-shell';
+import { site } from '@/lib/site';
 export const metadata = {
-  title: 'Patient Reviews | Tampa Chiropractor',
+  title: 'Reviews of Dr. Frankie Amarillas',
   description:
     'Patient perspectives on the personal approach at Feel Good Chiropractic in Tampa with Dr. Frankie Amarillas.',
-  alternates: { canonical: '/reviews' },
+  alternates: { canonical: '/reviews/' },
 };
 export default function Reviews() {
   return (
@@ -43,6 +45,15 @@ export default function Reviews() {
               Your appointment is a chance to discuss your own concerns, ask
               about the recommendation, and decide what feels right for you.
             </p>
+            <a
+              className="text-link"
+              href={site.googleListing}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Read more than 120 patient reviews on Google{' '}
+              <ArrowUpRight size={18} />
+            </a>
           </div>
         </div>
       </section>

@@ -4,7 +4,7 @@ import { notFound } from 'next/navigation';
 import { ArrowUpRight } from 'lucide-react';
 import { carePagesEs, findCareEs } from '@/lib/care-es';
 import { site } from '@/lib/site';
-import { languageAlternates, uiEs } from '@/lib/i18n';
+import { languageAlternates, uiEs, withSlash } from '@/lib/i18n';
 import { FAQ, VisitCTA, BookButton } from '@/components/site-shell';
 import { AppointmentAside } from '@/components/content';
 import { ogImage } from '@/lib/seo';
@@ -18,11 +18,14 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const page = findCareEs((await params).slug);
   if (!page) return { title: 'Página no encontrada', robots: { index: false } };
-  const path = `/es/${page.slug}`;
+  const path = withSlash(`/es/${page.slug}`);
   return {
     title: page.title,
     description: page.description,
-    alternates: { canonical: path, languages: languageAlternates(path) },
+    alternates: {
+      canonical: path,
+      languages: languageAlternates(`/es/${page.slug}`),
+    },
     openGraph: {
       title: page.title,
       description: page.description,
@@ -47,51 +50,53 @@ export default async function CareDetailEs({
         '@type': 'ListItem',
         position: 1,
         name: uiEs.breadcrumbHome,
-        item: `${site.url}/es`,
+        item: `${site.url}/es/`,
       },
       {
         '@type': 'ListItem',
         position: 2,
         name: uiEs.breadcrumbCare,
-        item: `${site.url}/es/cuidado`,
+        item: `${site.url}/es/cuidado/`,
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: page.label,
-        item: `${site.url}/es/${page.slug}`,
+        item: `${site.url}/es/${page.slug}/`,
       },
     ],
   };
-  const schema: object[] = [
-    crumbs,
-    {
+  const schema: object[] = [crumbs];
+  if (page.kind === 'service') {
+    schema.push({
       '@context': 'https://schema.org',
       '@type': 'Service',
       name: page.label,
       description: page.description,
       serviceType: page.label,
-      url: `${site.url}/es/${page.slug}`,
+      url: `${site.url}/es/${page.slug}/`,
       provider: { '@id': `${site.url}/#practice` },
       areaServed: { '@type': 'City', name: 'Tampa' },
       availableLanguage: ['Spanish', 'English'],
       inLanguage: 'es',
-    },
-  ];
+    });
+  }
   return (
     <main id="main" lang="es">
       <section className={`detail-hero ${page.kind}`}>
         <div className="container detail-hero-grid">
           <div>
             <nav className="breadcrumbs" aria-label="Ruta de navegación">
-              <a href="/es">{uiEs.breadcrumbHome}</a>
+              <a href="/es/">{uiEs.breadcrumbHome}</a>
               <span>/</span>
-              <a href="/es/cuidado">{uiEs.breadcrumbCare}</a>
+              <a href="/es/cuidado/">{uiEs.breadcrumbCare}</a>
               <span>/</span>
               <span>{page.label}</span>
             </nav>
-            <p className="eyebrow">{page.label} · Tampa, Florida</p>
-            <h1>{page.headline}</h1>
+            <h1>
+              <span className="eyebrow">{page.title}</span>{' '}
+              {page.headline}
+            </h1>
             <p className="page-lede">{page.intro}</p>
             <BookButton>Encontremos su siguiente paso</BookButton>
           </div>
@@ -156,7 +161,7 @@ export default async function CareDetailEs({
             {page.related.map((slug) => {
               const item = findCareEs(slug);
               return item ? (
-                <a href={`/es/${slug}`} key={slug}>
+                <a href={`/es/${slug}/`} key={slug}>
                   {item.label}
                   <ArrowUpRight size={24} />
                 </a>

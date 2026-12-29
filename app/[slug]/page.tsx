@@ -22,13 +22,13 @@ export async function generateMetadata({
     title: page.title,
     description: page.description,
     alternates: {
-      canonical: `/${page.slug}`,
+      canonical: `/${page.slug}/`,
       languages: languageAlternates(`/${page.slug}`),
     },
     openGraph: {
       title: page.title,
       description: page.description,
-      url: `/${page.slug}`,
+      url: `/${page.slug}/`,
       images: [ogImage],
     },
   };
@@ -49,13 +49,13 @@ export default async function CareDetail({
         '@type': 'ListItem',
         position: 2,
         name: 'Our care',
-        item: `${site.url}/care`,
+        item: `${site.url}/care/`,
       },
       {
         '@type': 'ListItem',
         position: 3,
         name: page.label,
-        item: `${site.url}/${page.slug}`,
+        item: `${site.url}/${page.slug}/`,
       },
     ],
   };
@@ -67,7 +67,7 @@ export default async function CareDetail({
       name: page.label,
       description: page.description,
       serviceType: page.label,
-      url: `${site.url}/${page.slug}`,
+      url: `${site.url}/${page.slug}/`,
       provider: { '@id': `${site.url}/#practice` },
       areaServed: { '@type': 'City', name: 'Tampa' },
       availableLanguage: ['English', 'Spanish'],
@@ -81,12 +81,14 @@ export default async function CareDetail({
             <nav className="breadcrumbs" aria-label="Breadcrumb">
               <a href="/">Home</a>
               <span>/</span>
-              <a href="/care">Our care</a>
+              <a href="/care/">Our care</a>
               <span>/</span>
               <span>{page.label}</span>
             </nav>
-            <p className="eyebrow">{page.label} · Tampa, Florida</p>
-            <h1>{page.headline}</h1>
+            <h1>
+              <span className="eyebrow">{page.title}</span>{' '}
+              {page.headline}
+            </h1>
             <p className="page-lede">{page.intro}</p>
             <BookButton>Let’s find your next step</BookButton>
           </div>
@@ -161,7 +163,7 @@ export default async function CareDetail({
             {page.related.map((slug) => {
               const item = findCare(slug);
               return item ? (
-                <a href={`/${slug}`} key={slug}>
+                <a href={`/${slug}/`} key={slug}>
                   {item.label}
                   <ArrowUpRight size={24} />
                 </a>

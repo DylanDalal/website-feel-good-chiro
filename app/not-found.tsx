@@ -16,7 +16,7 @@ export default function NotFound() {
           <a className="button" href="/">
             Back to feeling good ↗
           </a>
-          <a className="text-link" href="/care">
+          <a className="text-link" href="/care/">
             Explore our care
           </a>
         </div>

@@ -2,19 +2,19 @@ import { Photo } from '@/components/photo';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { BookButton, FAQ, VisitCTA } from '@/components/site-shell';
 import { CareLinks } from '@/components/content';
-import { carePagesEs } from '@/lib/care-es';
+import { conditionsEs, servicesEs } from '@/lib/care-es';
 import { languageAlternates } from '@/lib/i18n';
 import { ogImage } from '@/lib/seo';
 export const metadata = {
   title: 'Quiropráctico en Tampa | Se Habla Español',
   description:
     'Quiropráctico en Tampa que habla español. El Dr. Frankie Amarillas ofrece cuidado quiropráctico, acupuntura y rehabilitación en Ehrlich Road. Llame al 813-962-2489.',
-  alternates: { canonical: '/es', languages: languageAlternates('/es') },
+  alternates: { canonical: '/es/', languages: languageAlternates('/es') },
   openGraph: {
     title: 'Quiropráctico en Tampa | Feel Good Chiropractic',
     description:
       'Cuidado quiropráctico personal en Tampa con el Dr. Frankie Amarillas. Se habla español.',
-    url: '/es',
+    url: '/es/',
     locale: 'es_US',
     images: [ogImage],
   },
@@ -55,8 +55,10 @@ export default function HomeEs() {
         />
         <div className="container hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">Quiropráctico en Tampa · Se habla español</p>
             <h1>
+              <span className="eyebrow">
+                Quiropráctico en Tampa · Se habla español
+              </span>{' '}
               Vuelva a
               <br />
               sentirse bien.
@@ -68,7 +70,7 @@ export default function HomeEs() {
             </p>
             <div className="hero-actions">
               <BookButton>Encuentre su siguiente paso</BookButton>
-              <a className="text-link" href="/es/cuidado">
+              <a className="text-link" href="/es/cuidado/">
                 Ver nuestro cuidado <ArrowUpRight size={16} />
               </a>
             </div>
@@ -135,7 +137,7 @@ export default function HomeEs() {
               Conozca las opciones disponibles en nuestra oficina de Tampa.
             </p>
           </div>
-          <CareLinks pages={carePagesEs} base="/es" lang="es" />
+          <CareLinks pages={servicesEs} base="/es" lang="es" />
         </div>
       </section>
       <section className="home-doctor section" id="doctor">
@@ -170,8 +172,59 @@ export default function HomeEs() {
               aficionado a la vida al aire libre. Está aquí para ayudarle a
               entender su siguiente paso.
             </p>
-            <a className="text-link" href="/es/cuidado">
-              Ver todo el cuidado <ArrowUpRight size={18} />
+            <a className="text-link" href="/es/conozca-al-dr-frankie/">
+              Conozca al Dr. Frankie <ArrowUpRight size={18} />
+            </a>
+          </div>
+        </div>
+      </section>
+      <section className="section conditions-section" id="condiciones">
+        <div className="container">
+          <div className="section-heading">
+            <div>
+              <p className="eyebrow">¿Qué le trae por aquí?</p>
+              <h2>
+                Empiece por
+                <br />
+                cómo se siente.
+              </h2>
+            </div>
+            <p>
+              Dolor de espalda, de cuello o ciática: lea qué esperar y converse
+              sus opciones en español con el Dr. Frankie.
+            </p>
+          </div>
+          <div className="condition-grid">
+            {conditionsEs.map((page) => (
+              <a href={`/es/${page.slug}/`} key={page.slug}>
+                {page.label}
+                <ArrowUpRight size={24} />
+              </a>
+            ))}
+          </div>
+        </div>
+      </section>
+      <section className="location-section section">
+        <div className="container bio-grid">
+          <div>
+            <p className="eyebrow">Su oficina en el norte de Tampa</p>
+            <h2>Un quiropráctico cerca de Carrollwood, Northdale y Citrus Park.</h2>
+          </div>
+          <div className="prose">
+            <p>
+              Feel Good Chiropractic está en 5121 Ehrlich Road, Suite 109-A, en
+              el norte de Tampa. El Dr. Frankie atiende en español y en inglés a
+              pacientes de Carrollwood, Northdale, Lutz, Citrus Park, Westchase
+              y Town ’n’ Country.
+            </p>
+            <p>
+              La oficina abre lunes, miércoles y viernes, de 8am a 12pm y de 2pm
+              a 6pm; martes, jueves y sábado, con cita previa. Presenta
+              reclamaciones primarias a Medicare, Florida Blue y Cigna. Llame al
+              813-962-2489 para confirmar su plan.
+            </p>
+            <a className="text-link" href="/es/visitanos/">
+              Horario y cómo llegar <ArrowUpRight size={18} />
             </a>
           </div>
         </div>

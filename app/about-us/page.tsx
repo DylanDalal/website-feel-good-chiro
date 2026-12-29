@@ -2,13 +2,17 @@ import { Photo } from '@/components/photo';
 import { ArrowUpRight } from 'lucide-react';
 import { BookButton, VisitCTA } from '@/components/site-shell';
 import { site } from '@/lib/site';
+import { languageAlternates } from '@/lib/i18n';
 export const metadata = {
-  title: 'Meet Dr. Frankie Amarillas | Tampa Chiropractor',
+  title: 'Dr. Frankie Amarillas, Chiropractor',
   description:
     'Meet Dr. Frankie Amarillas, a Palmer graduate board-certified in chiropractic orthopedics, the non-surgical side of orthopedic care in Tampa. Se habla Español.',
-  alternates: { canonical: '/about-us' },
+  alternates: {
+    canonical: '/about-us/',
+    languages: languageAlternates('/about-us'),
+  },
 };
-const person = {
+export const person = {
   '@context': 'https://schema.org',
   '@type': 'Person',
   '@id': `${site.url}/#dr-frankie`,
@@ -31,7 +35,7 @@ const person = {
     name,
   })),
   image: `${site.url}/images/dr-frankie.jpg`,
-  url: `${site.url}/about-us`,
+  url: `${site.url}/about-us/`,
 };
 export default function About() {
   return (
@@ -39,8 +43,8 @@ export default function About() {
       <section className="about-hero">
         <div className="container about-grid">
           <div>
-            <p className="eyebrow">Meet your Tampa chiropractor</p>
             <h1>
+              <span className="eyebrow">Meet Dr. Frankie Amarillas</span>{' '}
               Easy to talk to.
               <br />
               Here to help.
@@ -158,7 +162,7 @@ export default function About() {
               things you love. Whether your version is a workout, a walk, or a
               more comfortable workday, it is worth talking about.
             </p>
-            <a className="text-link" href="/new-patients">
+            <a className="text-link" href="/new-patients/">
               Get comfortable with your first visit <ArrowUpRight size={18} />
             </a>
           </div>

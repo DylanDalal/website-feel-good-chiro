@@ -6,6 +6,23 @@ import { articles, findArticle } from '../data';
 import { AppointmentAside } from '@/components/content';
 import { site } from '@/lib/site';
 import { ogImage } from '@/lib/seo';
+// Send readers (and link value) from each article to the page about that care.
+const nextStep: Record<string, [href: string, label: string]> = {
+  'back-pain': ['/back-pain/', 'Back pain chiropractor in Tampa'],
+  'neck-pain': ['/neck-pain/', 'Neck pain chiropractor in Tampa'],
+  'knee-pain': ['/knee-pain/', 'Knee pain care in Tampa'],
+  headaches: ['/neck-pain/', 'Neck pain and headaches: what to ask'],
+  'joint-problems': ['/joint-pain/', 'Joint pain care in Tampa'],
+  'sports-related-injury': ['/foot-care/', 'Foot and ankle care in Tampa'],
+  'musculoskeletal-sports-injury': [
+    '/sports-chiropractic/',
+    'Sports chiropractor in Tampa',
+  ],
+  'sports-orthopedics': [
+    '/sports-chiropractic/',
+    'Sports chiropractor in Tampa',
+  ],
+};
 export function generateStaticParams() {
   return articles.map(({ slug }) => ({ slug }));
 }
@@ -19,12 +36,12 @@ export async function generateMetadata({
     ? {
         title: a.title,
         description: a.description,
-        alternates: { canonical: `/articles/${a.slug}` },
+        alternates: { canonical: `/articles/${a.slug}/` },
         openGraph: {
           title: a.title,
           description: a.description,
           type: 'article',
-          url: `/articles/${a.slug}`,
+          url: `/articles/${a.slug}/`,
           images: [ogImage],
         },
       }
@@ -37,6 +54,7 @@ export default async function ArticleDetail({
 }) {
   const a = findArticle((await params).slug);
   if (!a) notFound();
+  const next = nextStep[a.slug] ?? ['/care/', 'Explore our care'];
   const related = articles
     .filter((x) => x.category === a.category && x.slug !== a.slug)
     .slice(0, 2);
@@ -45,14 +63,14 @@ export default async function ArticleDetail({
     '@type': 'Article',
     headline: a.title,
     description: a.description,
-    mainEntityOfPage: `${site.url}/articles/${a.slug}`,
+    mainEntityOfPage: `${site.url}/articles/${a.slug}/`,
     publisher: { '@id': `${site.url}/#practice` },
   };
   return (
     <main id="main">
       <article>
         <header className="article-intro container">
-          <a className="text-link" href="/articles">
+          <a className="text-link" href="/articles/">
             <ArrowLeft size={16} /> The feel good library
           </a>
           <p className="eyebrow">{a.category}</p>
@@ -84,8 +102,8 @@ export default async function ArticleDetail({
                 Your symptoms, health history, and goals deserve their own
                 conversation.
               </p>
-              <a className="text-link" href="/care">
-                Explore our care <ArrowUpRight size={18} />
+              <a className="text-link" href={next[0]}>
+                {next[1]} <ArrowUpRight size={18} />
               </a>
             </div>
           </div>
@@ -97,7 +115,7 @@ export default async function ArticleDetail({
           <p className="eyebrow">A little more reading</p>
           <div className="related-links">
             {related.map((x) => (
-              <a href={`/articles/${x.slug}`} key={x.slug}>
+              <a href={`/articles/${x.slug}/`} key={x.slug}>
                 {x.title}
                 <ArrowUpRight size={22} />
               </a>
