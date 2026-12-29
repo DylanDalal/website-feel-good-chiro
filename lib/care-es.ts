@@ -19,7 +19,7 @@ const movimiento = {
 export const carePagesEs: CarePage[] = [
   {
     slug: 'quiropractica',
-    title: 'Quiropráctico en Tampa, FL',
+    title: 'Cuidado Quiropráctico en Tampa',
     label: 'Cuidado quiropráctico',
     kind: 'service',
     headline: 'El buen cuidado empieza con una buena conversación.',
@@ -80,7 +80,7 @@ export const carePagesEs: CarePage[] = [
           'Sí. Traiga los informes pertinentes y una lista de sus medicamentos y otros proveedores de salud. La información existente ayuda a guiar la conversación; aun así puede ser necesaria una evaluación adicional.',
       },
     ],
-    related: ['terapia-de-tejidos-blandos', 'acupuntura', 'descompresion-cox'],
+    related: ['dolor-de-espalda', 'dolor-de-cuello', 'terapia-de-tejidos-blandos'],
     source: {
       label: 'NCCIH: Manipulación espinal',
       url: 'https://www.nccih.nih.gov/health/spinal-manipulation-what-you-need-to-know',
@@ -200,7 +200,7 @@ export const carePagesEs: CarePage[] = [
           'Mantenga las citas médicas y de especialistas que le hayan recomendado. El cuidado quiropráctico debe encajar dentro de un plan coordinado, y los síntomas urgentes o progresivos requieren evaluación médica.',
       },
     ],
-    related: ['quiropractica', 'quiropractica-deportiva', 'acupuntura'],
+    related: ['dolor-de-espalda', 'ciatica', 'quiropractica'],
   },
   {
     slug: 'quiropractica-deportiva',
@@ -396,7 +396,182 @@ export const carePagesEs: CarePage[] = [
     ],
     related: ['quiropractica', 'quiropractica-deportiva', 'acupuntura'],
   },
+  {
+    slug: 'dolor-de-espalda',
+    title: 'Quiropráctico para Dolor de Espalda en Tampa',
+    label: 'Dolor de espalda',
+    kind: 'condition',
+    headline: 'Cuando su espalda tiene otros planes.',
+    description:
+      '¿Dolor de espalda baja, media o alta? El Dr. Frankie Amarillas, quiropráctico en Tampa, le examina y le explica sus opciones en español. Llame al 813-962-2489.',
+    intro:
+      'Levantarse de la cama, pasar el día sentado en el trabajo, recoger algo del piso: con dolor de espalda, lo de siempre se vuelve difícil. Empecemos por lo que ha cambiado para usted.',
+    ...consulta,
+    sections: [
+      {
+        heading: 'Su historia importa.',
+        paragraphs: [
+          'Cuéntele al Dr. Frankie dónde siente el dolor, cuándo empezó y si cambia al sentarse, pararse, caminar o levantar peso. Mencione si el dolor baja hacia una pierna, si nota cambios en la sensibilidad y cualquier cosa que le interrumpa el sueño.',
+          'El dolor de espalda baja, la molestia en la espalda media y la tensión en la espalda alta son descripciones, no diagnósticos. El examen ayuda a decidir si el cuidado conservador es apropiado o si hace falta otra evaluación médica.',
+        ],
+      },
+      {
+        heading: 'Un plan de cuidado práctico.',
+        paragraphs: [
+          'Según los hallazgos, su plan puede incluir tratamiento quiropráctico, cuidado de tejidos blandos, ejercicios funcionales u orientación sobre las actividades que empeoran los síntomas. Cuando sea apropiado, también puede conversar sobre la flexión-distracción lumbar Cox y la acupuntura.',
+          'Lo que importa son los cambios útiles: con qué comodidad se mueve, qué puede hacer y cómo responde con el tiempo. Toda recomendación debe dejar espacio para volver a evaluar.',
+        ],
+      },
+      {
+        heading: 'Hernia de disco, nervio pinzado o estenosis: traiga sus preguntas.',
+        paragraphs: [
+          'Si le han dicho que tiene una hernia de disco, un nervio pinzado o estenosis espinal, traiga los informes y las recomendaciones que ya tenga. El Dr. Frankie puede ayudarle a entender cómo se relaciona esa información con sus síntomas y sus opciones.',
+          'Busque atención de emergencia si aparecen cambios nuevos al orinar o evacuar, adormecimiento en la zona de la ingle, o debilidad fuerte o que empeora en las piernas. Un golpe fuerte, fiebre con dolor de espalda u otros cambios preocupantes también requieren evaluación médica pronta.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: '¿Puedo venir por un dolor de espalda crónico?',
+        answer:
+          'Sí. Traiga el historial de sus síntomas y de los tratamientos anteriores, incluso lo que ayudó y lo que no. La meta es conversar opciones realistas a partir de una evaluación actualizada.',
+      },
+      {
+        question: '¿Necesito una radiografía o una resonancia antes de venir?',
+        answer:
+          'No todo dolor de espalda necesita estudios de imagen. Su historial y el examen ayudan a determinar si serían útiles o si conviene una referencia.',
+      },
+      {
+        question: '¿Y si el dolor me baja por la pierna?',
+        answer:
+          'Dígalo al hacer la cita y coméntelo durante la consulta. El dolor, el hormigueo, el adormecimiento o la debilidad en la pierna pueden cambiar la evaluación. Una debilidad nueva o que empeora necesita atención médica pronta.',
+      },
+    ],
+    related: ['ciatica', 'descompresion-cox', 'quiropractica'],
+    source: {
+      label: 'NCCIH: Manipulación espinal y dolor lumbar (en inglés)',
+      url: 'https://www.nccih.nih.gov/health/spinal-manipulation-what-you-need-to-know',
+    },
+  },
+  {
+    slug: 'dolor-de-cuello',
+    title: 'Quiropráctico para Dolor de Cuello en Tampa',
+    label: 'Dolor de cuello',
+    kind: 'condition',
+    headline: 'Un poco menos de rigidez. Un poco más de libertad.',
+    description:
+      'Evaluación y cuidado para el dolor y la rigidez de cuello en Tampa con el Dr. Frankie Amarillas, quiropráctico que habla español. Llame al 813-962-2489.',
+    intro:
+      'Un cuello rígido puede acompañarle desde el escritorio hasta el camino a casa. Sea nuevo, recurrente o relacionado con una lesión, traiga la historia completa a su cita.',
+    ...movimiento,
+    sections: [
+      {
+        heading: 'Busquemos el patrón.',
+        paragraphs: [
+          '¿Cuándo empieza la molestia? ¿Le cuesta girar la cabeza? ¿Nota dolores de cabeza, síntomas que bajan por un brazo, mareos o cambios en el equilibrio? Esos detalles ayudan a guiar el siguiente paso.',
+          'El Dr. Frankie considera su historial y su movimiento antes de recomendar un tratamiento. Un choque reciente, otra lesión o síntomas neurológicos nuevos pueden requerir otro nivel de evaluación.',
+        ],
+      },
+      {
+        heading: 'Cuidado que respeta su comodidad.',
+        paragraphs: [
+          'Cuando el cuidado conservador es apropiado, las opciones pueden incluir movilización o manipulación articular, técnicas de tejidos blandos, ejercicios y cambios prácticos en su escritorio o en sus actividades. Puede conversar alternativas y preferencias antes de cualquier tratamiento.',
+          'La manipulación del cuello tiene riesgos posibles, entre ellos complicaciones graves aunque poco frecuentes. Pregunte por sus factores de riesgo y por los beneficios y las alternativas de cada técnica propuesta. Su consentimiento importa.',
+        ],
+      },
+      {
+        heading: 'El movimiento diario es parte del plan.',
+        paragraphs: [
+          'Traiga detalles sobre su puesto de trabajo, sus hábitos de sueño y las actividades a las que quiere volver. No existe una postura perfecta para mantener todo el día; la meta es un plan que de verdad pueda seguir.',
+          'Un dolor de cabeza repentino y muy fuerte, dificultad para hablar, debilidad, pérdida del equilibrio o dolor de cuello después de un golpe fuerte necesitan evaluación médica inmediata. No espere a una cita quiropráctica de rutina.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: '¿Un dolor de cabeza puede venir del cuello?',
+        answer:
+          'Algunos dolores de cabeza pueden involucrar el cuello, pero tienen muchas causas posibles. Cuéntele al Dr. Frankie cómo se presentan y qué otros síntomas nota. Una referencia médica puede ser apropiada.',
+      },
+      {
+        question: '¿Me pueden evaluar después de un latigazo cervical?',
+        answer:
+          'Llame para conversar sobre una cita una vez atendida cualquier urgencia. Traiga información sobre el choque, sus síntomas y cualquier evaluación médica que ya le hayan hecho.',
+      },
+      {
+        question: '¿Me tienen que ajustar el cuello?',
+        answer:
+          'Converse sus preferencias antes del tratamiento. Puede preguntar por opciones más suaves y por alternativas, y puede rechazar una técnica en particular.',
+      },
+    ],
+    related: ['quiropractica', 'terapia-de-tejidos-blandos', 'acupuntura'],
+    source: {
+      label: 'NCCIH: Beneficios y riesgos de la manipulación espinal (en inglés)',
+      url: 'https://www.nccih.nih.gov/health/spinal-manipulation-what-you-need-to-know',
+    },
+  },
+  {
+    slug: 'ciatica',
+    title: 'Quiropráctico para Ciática en Tampa',
+    label: 'Ciática',
+    kind: 'condition',
+    headline: 'Hablemos de ese dolor que le baja por la pierna.',
+    description:
+      'Conozca los síntomas de la ciática y las opciones de cuidado conservador con el Dr. Frankie Amarillas en Tampa. Se habla español. Llame al 813-962-2489.',
+    intro:
+      'Un dolor que va de la espalda o el glúteo hacia la pierna puede hacer difícil sentarse, manejar y caminar. Una evaluación clara es el lugar para empezar.',
+    ...consulta,
+    sections: [
+      {
+        heading: 'Qué es la ciática.',
+        paragraphs: [
+          'La ciática describe los síntomas relacionados con la irritación o la compresión en el recorrido del nervio ciático. Puede incluir dolor punzante o ardor en la pierna, hormigueo, adormecimiento o debilidad. El dolor de pierna también puede tener otras causas.',
+          'Cuéntele al Dr. Frankie hasta dónde llegan los síntomas, si cambian con el movimiento y cuándo empezaron. Mencione cualquier pérdida de fuerza o cambio en la sensibilidad.',
+        ],
+      },
+      {
+        heading: 'Un cuidado acorde con los hallazgos.',
+        paragraphs: [
+          'El Dr. Frankie considerará si el cuidado quiropráctico conservador es adecuado y si hacen falta más estudios u otra evaluación médica. Traiga los informes si ya tiene estudios de imagen o un diagnóstico.',
+          'Un plan puede incluir cambios en sus actividades, rehabilitación y técnicas manuales apropiadas. La flexión-distracción Cox es una de las opciones disponibles en la oficina, pero el enfoque correcto depende de su evaluación individual.',
+        ],
+      },
+      {
+        heading: 'Cuándo no esperar.',
+        paragraphs: [
+          'Vaya a una sala de emergencias si tiene dificultad nueva para orinar, pérdida de control de la vejiga o los intestinos, adormecimiento en los genitales o los glúteos, o debilidad fuerte o que empeora en ambas piernas. Pueden ser señales de un problema serio de la columna.',
+          'Si los síntomas empeoran o le impiden hacer sus actividades normales, busque una evaluación médica pronto aunque no tenga esas señales de emergencia.',
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: '¿Todo dolor de pierna es ciática?',
+        answer:
+          'No. Los problemas de cadera, articulares, musculares, vasculares y de otro tipo también pueden causar dolor de pierna. Una evaluación es más útil que elegir un tratamiento solo por el nombre del síntoma.',
+      },
+      {
+        question: '¿El cuidado quiropráctico cura la ciática?',
+        answer:
+          'No se puede garantizar ningún resultado. Que el cuidado quiropráctico sea apropiado depende de la causa, la gravedad y los hallazgos. Algunas personas necesitan atención de otro proveedor o de un especialista.',
+      },
+      {
+        question: '¿Qué debo llevar a la cita?',
+        answer:
+          'Traiga los informes de imagen que tenga, una lista de sus medicamentos y notas sobre sus síntomas, los tratamientos anteriores y las actividades que mejoran o empeoran el problema.',
+      },
+    ],
+    related: ['dolor-de-espalda', 'descompresion-cox', 'quiropractica'],
+    source: {
+      label: 'NHS: Ciática, síntomas y señales de alarma (en inglés)',
+      url: 'https://www.nhs.uk/conditions/sciatica/',
+    },
+  },
 ];
+export const servicesEs = carePagesEs.filter((page) => page.kind === 'service');
+export const conditionsEs = carePagesEs.filter(
+  (page) => page.kind === 'condition',
+);
 export function findCareEs(slug: string) {
   return carePagesEs.find((page) => page.slug === slug);
 }

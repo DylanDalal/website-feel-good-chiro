@@ -8,7 +8,7 @@ export const metadata = {
   description:
     'Visit Feel Good Chiropractic at 5121 Ehrlich Road, Suite 109-A, Tampa, FL 33624. Call 813-962-2489 for appointments, office hours, and directions.',
   alternates: {
-    canonical: '/contact',
+    canonical: '/contact/',
     languages: languageAlternates('/contact'),
   },
 };
@@ -34,7 +34,7 @@ export default function Contact() {
   return (
     <main id="main">
       <PageIntro
-        eyebrow="Ehrlich Road · Tampa, Florida"
+        eyebrow="Hours & directions · Ehrlich Road, North Tampa"
         title="Your next good day starts here."
         text="Book online or give us a call. We’re happy to help with appointments, directions, and questions before your visit."
       >
@@ -141,7 +141,7 @@ export default function Contact() {
             Find your forms and get a feel for what happens at your first
             appointment.
           </p>
-          <a className="text-link" href="/new-patients">
+          <a className="text-link" href="/new-patients/">
             Plan your first visit <ArrowUpRight size={18} />
           </a>
         </div>

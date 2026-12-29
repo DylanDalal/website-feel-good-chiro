@@ -1,7 +1,7 @@
 import { ArrowUpRight } from 'lucide-react';
 import { PageIntro, CareLinks } from '@/components/content';
 import { VisitCTA } from '@/components/site-shell';
-import { carePagesEs } from '@/lib/care-es';
+import { conditionsEs, servicesEs } from '@/lib/care-es';
 import { languageAlternates } from '@/lib/i18n';
 import { ogImage } from '@/lib/seo';
 export const metadata = {
@@ -9,14 +9,14 @@ export const metadata = {
   description:
     'Cuidado quiropráctico, acupuntura, descompresión Cox, rehabilitación deportiva y terapia de tejidos blandos en Tampa. Se habla español.',
   alternates: {
-    canonical: '/es/cuidado',
+    canonical: '/es/cuidado/',
     languages: languageAlternates('/es/cuidado'),
   },
   openGraph: {
     title: 'Servicios Quiroprácticos en Tampa | Feel Good Chiropractic',
     description:
       'Conozca las opciones de cuidado disponibles en nuestra oficina de Tampa. Se habla español.',
-    url: '/es/cuidado',
+    url: '/es/cuidado/',
     locale: 'es_US',
     images: [ogImage],
   },
@@ -25,7 +25,7 @@ export default function CuidadoEs() {
   return (
     <main id="main" lang="es">
       <PageIntro
-        eyebrow="Nuestro cuidado · Tampa, Florida"
+        eyebrow="Servicios quiroprácticos en Tampa"
         title="Un buen lugar para empezar."
         text="Usted trae sus preguntas, sus metas y aquello que le ha estado molestando. Repasaremos las opciones juntos."
       />
@@ -45,7 +45,7 @@ export default function CuidadoEs() {
               en Feel Good Chiropractic.
             </p>
           </div>
-          <CareLinks pages={carePagesEs} base="/es" lang="es" />
+          <CareLinks pages={servicesEs} base="/es" lang="es" />
         </div>
       </section>
       <section className="section">
@@ -61,27 +61,21 @@ export default function CuidadoEs() {
             </p>
           </div>
           <div className="condition-grid">
-            <a href="/es/quiropractica">
-              Dolor de espalda
-              <ArrowUpRight size={24} />
-            </a>
-            <a href="/es/quiropractica">
-              Dolor de cuello
-              <ArrowUpRight size={24} />
-            </a>
-            <a href="/es/descompresion-cox">
-              Ciática
-              <ArrowUpRight size={24} />
-            </a>
-            <a href="/es/quiropractica-deportiva">
+            {conditionsEs.map((page) => (
+              <a href={`/es/${page.slug}/`} key={page.slug}>
+                {page.label}
+                <ArrowUpRight size={24} />
+              </a>
+            ))}
+            <a href="/es/quiropractica-deportiva/">
               Lesiones deportivas
               <ArrowUpRight size={24} />
             </a>
-            <a href="/es/terapia-de-tejidos-blandos">
+            <a href="/es/terapia-de-tejidos-blandos/">
               Tensión muscular
               <ArrowUpRight size={24} />
             </a>
-            <a href="/es/acupuntura">
+            <a href="/es/acupuntura/">
               Dolor de cabeza
               <ArrowUpRight size={24} />
             </a>

@@ -24,6 +24,8 @@ export const site = {
   city: 'Tampa, FL 33624',
   directions:
     'https://www.google.com/maps/search/?api=1&query=Feel+Good+Chiropractic+5121+Ehrlich+Rd+Tampa+FL+33624',
+  // The practice's own Google listing (not the separate one under his name).
+  googleListing: 'https://www.google.com/maps?cid=13379486636497177849',
   forms:
     'https://s47075.pcdn.co/wp-content/uploads/sites/144/2018/10/NewPatientForms.pdf',
   geo: { latitude: 28.0859654, longitude: -82.5363292 },

@@ -15,7 +15,7 @@ const clientDir = join(root, 'dist/client');
 const prerenderDir = join(root, 'dist/server/prerendered-routes');
 const outDir = join(root, 'dist/netlify');
 
-const { languageAlternates } = await import(join(root, 'lib/i18n.ts'));
+const { languageAlternates, withSlash } = await import(join(root, 'lib/i18n.ts'));
 const { site } = await import(join(root, 'lib/site.ts'));
 const { default: nextConfig } = await import(join(root, 'next.config.ts'));
 
@@ -57,7 +57,7 @@ for (const file of await walk(prerenderDir)) {
 const { paths } = JSON.parse(
   await readFile(join(root, 'dist/server/vinext-prerender-paths.json'), 'utf8'),
 );
-const abs = (path) => site.url + (path === '/' ? '' : path);
+const abs = (path) => site.url + (path === '/' ? '' : withSlash(path));
 const lastmod = new Date().toISOString();
 const urls = paths
   .map((path) => {

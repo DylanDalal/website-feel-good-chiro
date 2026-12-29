@@ -7,13 +7,13 @@ export const metadata = {
   title: 'Chiropractic Services & Pain Care in Tampa',
   description:
     'Explore chiropractic care, acupuncture, Cox decompression, sports rehabilitation, exercise recovery, and care for back, neck, joint, and movement concerns in Tampa.',
-  alternates: { canonical: '/care', languages: languageAlternates('/care') },
+  alternates: { canonical: '/care/', languages: languageAlternates('/care') },
 };
 export default function Care() {
   return (
     <main id="main">
       <PageIntro
-        eyebrow="Our care · Tampa, Florida"
+        eyebrow="Chiropractic services in Tampa"
         title="A good place to start."
         text="You bring your questions, your goals, and whatever’s been bothering you. We’ll work through the options together."
       />
@@ -51,16 +51,16 @@ export default function Care() {
           </div>
           <div className="condition-grid">
             {conditions.map((page) => (
-              <a href={`/${page.slug}`} key={page.slug}>
+              <a href={`/${page.slug}/`} key={page.slug}>
                 {page.label}
                 <ArrowUpRight size={24} />
               </a>
             ))}
-            <a href="/articles/headaches">
+            <a href="/articles/headaches/">
               Headaches
               <ArrowUpRight size={24} />
             </a>
-            <a href="/articles/care-after-auto-accidents">
+            <a href="/articles/care-after-auto-accidents/">
               Care after a car accident
               <ArrowUpRight size={24} />
             </a>

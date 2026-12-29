@@ -5,6 +5,7 @@ import { services, conditions } from '@/lib/care';
 import { articles } from './articles/data';
 import { patientFAQs } from './new-patients/page';
 import { ogImage } from '@/lib/seo';
+import { site } from '@/lib/site';
 import { languageAlternates } from '@/lib/i18n';
 export const metadata = {
   alternates: { canonical: '/', languages: languageAlternates('/') },
@@ -15,6 +16,14 @@ export const metadata = {
     url: '/',
     images: [ogImage],
   },
+};
+// Google shows "feelgoodchiro.net" as the site name; this asks for the real one.
+const website = {
+  '@context': 'https://schema.org',
+  '@type': 'WebSite',
+  name: site.name,
+  alternateName: ['Feel Good Chiro', 'feelgoodchiro.net'],
+  url: `${site.url}/`,
 };
 export default function Home() {
   return (
@@ -30,11 +39,11 @@ export default function Home() {
         />
         <div className="container hero-grid">
           <div className="hero-copy">
-            <p className="eyebrow">
-              Chiropractor in Tampa · Non-surgical orthopedics, acupuncture &
-              recovery
-            </p>
             <h1>
+              <span className="eyebrow">
+                Tampa chiropractor · Non-surgical orthopedics, acupuncture &
+                recovery
+              </span>{' '}
               Get back to
               <br />
               feeling good.
@@ -46,7 +55,7 @@ export default function Home() {
             </p>
             <div className="hero-actions">
               <BookButton>Find your next step</BookButton>
-              <a className="text-link" href="/about-us">
+              <a className="text-link" href="/about-us/">
                 Meet Dr. Frankie <ArrowUpRight size={16} />
               </a>
             </div>
@@ -114,7 +123,7 @@ export default function Home() {
           </div>
           <div className="home-service-list">
             {services.map((s, i) => (
-              <a href={`/${s.slug}`} key={s.slug}>
+              <a href={`/${s.slug}/`} key={s.slug}>
                 <span className="service-number">0{i + 1}</span>
                 <h3>{s.label}</h3>
                 <p>
@@ -168,7 +177,7 @@ export default function Home() {
               Also a fan of life outdoors, and here to help you make sense of
               your next step.
             </p>
-            <a className="text-link" href="/about-us">
+            <a className="text-link" href="/about-us/">
               Get to know Dr. Frankie <ArrowUpRight size={18} />
             </a>
           </div>
@@ -195,10 +204,10 @@ export default function Home() {
             functional exercise, and an infrared sauna right here in the office.
           </p>
           <div className="hero-actions">
-            <a className="button" href="/exercise-recovery">
+            <a className="button" href="/exercise-recovery/">
               Explore recovery <ArrowUpRight size={18} />
             </a>
-            <a className="text-link" href="/sports-chiropractic">
+            <a className="text-link" href="/sports-chiropractic/">
               Sports & rehabilitation <ArrowUpRight size={16} />
             </a>
           </div>
@@ -222,16 +231,16 @@ export default function Home() {
           </div>
           <div className="condition-grid">
             {conditions.map((page) => (
-              <a href={`/${page.slug}`} key={page.slug}>
+              <a href={`/${page.slug}/`} key={page.slug}>
                 {page.label}
                 <ArrowUpRight size={24} />
               </a>
             ))}
-            <a href="/articles/headaches">
+            <a href="/articles/headaches/">
               Headaches
               <ArrowUpRight size={24} />
             </a>
-            <a href="/articles/care-after-auto-accidents">
+            <a href="/articles/care-after-auto-accidents/">
               After a car accident
               <ArrowUpRight size={24} />
             </a>
@@ -251,7 +260,7 @@ export default function Home() {
               No need to have it all figured out. That’s what the conversation
               is for.
             </p>
-            <a className="text-link" href="/new-patients">
+            <a className="text-link" href="/new-patients/">
               Plan your first visit <ArrowUpRight size={18} />
             </a>
           </div>
@@ -294,7 +303,7 @@ export default function Home() {
             “He is clearly tailoring his treatment for each patient.”
           </blockquote>
           <p>Janel C. · Excerpt from a published patient review</p>
-          <a className="text-link" href="/reviews">
+          <a className="text-link" href="/reviews/">
             More patient perspectives <ArrowUpRight size={18} />
           </a>
         </div>
@@ -310,7 +319,7 @@ export default function Home() {
                 More understanding.
               </h2>
             </div>
-            <a className="text-link" href="/articles">
+            <a className="text-link" href="/articles/">
               All articles <ArrowUpRight size={18} />
             </a>
           </div>
@@ -318,7 +327,7 @@ export default function Home() {
             {[articles[1], articles[2], articles[8]].map((a) => (
               <a
                 className="resource-card"
-                href={`/articles/${a.slug}`}
+                href={`/articles/${a.slug}/`}
                 key={a.slug}
               >
                 <span className="small">{a.category}</span>
@@ -329,6 +338,31 @@ export default function Home() {
                 </span>
               </a>
             ))}
+          </div>
+        </div>
+      </section>
+      <section className="location-section section">
+        <div className="container bio-grid">
+          <div>
+            <p className="eyebrow">Your North Tampa office</p>
+            <h2>A chiropractor near Carrollwood, Northdale and Citrus Park.</h2>
+          </div>
+          <div className="prose">
+            <p>
+              Feel Good Chiropractic is at 5121 Ehrlich Road, Suite 109-A, in
+              North Tampa. Dr. Frankie sees patients from Carrollwood,
+              Northdale, Lutz, Citrus Park, Westchase, and Town ’n’ Country, in
+              English and in Spanish.
+            </p>
+            <p>
+              The office is open Monday, Wednesday, and Friday, 8am to 12pm and
+              2pm to 6pm, with Tuesday, Thursday, and Saturday by appointment.
+              It files primary claims for Medicare, Florida Blue, and Cigna.
+              Call {site.phone} to check your plan.
+            </p>
+            <a className="text-link" href="/contact/">
+              Hours and directions <ArrowUpRight size={18} />
+            </a>
           </div>
         </div>
       </section>
@@ -357,6 +391,10 @@ export default function Home() {
         </div>
       </section>
       <VisitCTA />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(website) }}
+      />
     </main>
   );
 }

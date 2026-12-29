@@ -3,7 +3,7 @@ export const metadata = {
   title: 'Website Privacy',
   description:
     'Information about using the Feel Good Chiropractic website, contacting the office, and external booking services.',
-  alternates: { canonical: '/privacy' },
+  alternates: { canonical: '/privacy/' },
 };
 export default function Privacy() {
   return (
@@ -49,7 +49,7 @@ export default function Privacy() {
         is difficult to access, the office can help you obtain the information
         another way.
       </p>
-      <a className="text-link" href="/contact">
+      <a className="text-link" href="/contact/">
         Office contact information
       </a>
     </main>

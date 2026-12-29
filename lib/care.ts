@@ -519,7 +519,7 @@ export const carePages: CarePage[] = [
   },
   {
     slug: 'sciatica',
-    title: 'Sciatica Evaluation & Care in Tampa',
+    title: 'Sciatica Chiropractor in Tampa',
     label: 'Sciatica',
     kind: 'condition',
     headline: 'Let’s talk about that pain down your leg.',
@@ -576,7 +576,7 @@ export const carePages: CarePage[] = [
   },
   {
     slug: 'knee-pain',
-    title: 'Knee Pain Care & Rehabilitation in Tampa',
+    title: 'Knee Pain Chiropractor in Tampa',
     label: 'Knee pain',
     kind: 'condition',
     headline: 'For stairs, strolls, and everything after.',
@@ -624,7 +624,7 @@ export const carePages: CarePage[] = [
   },
   {
     slug: 'shoulder-pain',
-    title: 'Shoulder Pain Care in Tampa',
+    title: 'Shoulder Pain Chiropractor in Tampa',
     label: 'Shoulder pain',
     kind: 'condition',
     headline: 'Reach for a more comfortable day.',

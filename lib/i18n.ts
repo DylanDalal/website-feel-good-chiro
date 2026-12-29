@@ -11,7 +11,21 @@ export const routePairs: { en: string; es: string }[] = [
   { en: '/sports-chiropractic', es: '/es/quiropractica-deportiva' },
   { en: '/exercise-recovery', es: '/es/recuperacion' },
   { en: '/soft-tissue-therapy', es: '/es/terapia-de-tejidos-blandos' },
+  { en: '/back-pain', es: '/es/dolor-de-espalda' },
+  { en: '/neck-pain', es: '/es/dolor-de-cuello' },
+  { en: '/sciatica', es: '/es/ciatica' },
+  { en: '/about-us', es: '/es/conozca-al-dr-frankie' },
 ];
+/**
+ * The URL the host actually serves. Netlify answers /care with a redirect to
+ * /care/, so canonicals, hreflang, the sitemap and internal links all have to
+ * use the slashed form or they point Google at a redirect.
+ */
+export function withSlash(path: string) {
+  const [route, hash] = path.split('#');
+  const slashed = route.endsWith('/') ? route : `${route}/`;
+  return hash ? `${slashed}#${hash}` : slashed;
+}
 export function pairFor(path: string) {
   return routePairs.find((pair) => pair.en === path || pair.es === path);
 }
@@ -22,7 +36,11 @@ export function pairFor(path: string) {
 export function languageAlternates(path: string) {
   const pair = pairFor(path);
   if (!pair) return undefined;
-  return { 'en-US': pair.en, 'es-US': pair.es, 'x-default': pair.en };
+  return {
+    'en-US': withSlash(pair.en),
+    'es-US': withSlash(pair.es),
+    'x-default': withSlash(pair.en),
+  };
 }
 /** The other language's URL for the header toggle, or null if untranslated. */
 export function counterpart(path: string): { href: string; to: Locale } | null {
@@ -36,9 +54,9 @@ export const uiEs = {
   book: 'Reservar una cita',
   breadcrumbHome: 'Inicio',
   breadcrumbCare: 'Nuestro cuidado',
-  faqEyebrow: 'Antes de tu visita',
+  faqEyebrow: 'Antes de su visita',
   faqTitle: 'Algunas buenas preguntas.',
-  keepExploring: 'Sigue explorando',
+  keepExploring: 'Siga explorando',
   learnMore: 'Más información',
   disclaimer:
     'Información general únicamente. Se necesita un examen individual para recomendar un tratamiento. En caso de emergencia médica, llame al 911.',

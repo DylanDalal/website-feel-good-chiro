@@ -1,14 +1,7 @@
-import { ArrowUpRight, Phone, MapPin } from 'lucide-react';
+import { ArrowUpRight, MapPin } from 'lucide-react';
 import { site } from '@/lib/site';
-import { SiteNav, HeaderActions } from '@/components/site-nav';
-
-export function Brand() {
-  return (
-    <a className="brand" href="/" aria-label="Feel Good Chiropractic home">
-      feel good<span>CHIROPRACTIC</span>
-    </a>
-  );
-}
+import { Brand, SiteNav, HeaderActions } from '@/components/site-nav';
+export { Footer } from '@/components/site-footer';
 
 export function BookButton({
   children = 'Book an appointment',
@@ -30,77 +23,6 @@ export function Header() {
       <SiteNav />
       <HeaderActions />
     </header>
-  );
-}
-
-export function Footer() {
-  return (
-    <footer className="site-footer">
-      <div className="footer-grid">
-        <div>
-          <Brand />
-          <p>
-            Good care. More life.
-            <br />
-            Your neighborhood chiropractor in Tampa.
-          </p>
-          <p className="small">Se habla Español.</p>
-        </div>
-        <div>
-          <h2>Find your feel good</h2>
-          <a href="/chiropractic-care">Chiropractic care</a>
-          <a href="/acupuncture">Acupuncture</a>
-          <a href="/cox-spinal-decompression">Cox decompression</a>
-          <a href="/sports-chiropractic">Sports & rehabilitation</a>
-          <a href="/exercise-recovery">Recovery & sauna</a>
-          <a href="/care#conditions">Pain & movement</a>
-        </div>
-        <div>
-          <h2>Make yourself at home</h2>
-          <a href="/about-us">Meet Dr. Frankie</a>
-          <a href="/new-patients">New patients & forms</a>
-          <a href="/articles">Articles & resources</a>
-          <a href="/contact">Hours & directions</a>
-          <a
-            href="https://www.designsforhealth.com/u/frankieamarillasdc"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Vitamin orders ↗
-          </a>
-        </div>
-        <div>
-          <h2>Come say hello</h2>
-          <a href={site.directions} target="_blank" rel="noreferrer">
-            {site.address}
-            <br />
-            {site.city}
-          </a>
-          <a href={site.tel}>{site.phone}</a>
-          <a href={`mailto:${site.email}`}>{site.email}</a>
-          <a
-            href="https://www.facebook.com/feelgoodchiro/"
-            target="_blank"
-            rel="noreferrer"
-          >
-            Facebook ↗
-          </a>
-        </div>
-      </div>
-      <div className="footer-bottom">
-        <span>© {new Date().getFullYear()} Feel Good Chiropractic</span>
-        <a href="/privacy">Privacy</a>
-        <span>Be well. Live well.</span>
-      </div>
-      <div className="mobile-actions">
-        <a href={site.tel}>
-          <Phone size={16} /> Call the office
-        </a>
-        <a href={site.booking} target="_blank" rel="noreferrer">
-          Book a visit <ArrowUpRight size={16} />
-        </a>
-      </div>
-    </footer>
   );
 }
 

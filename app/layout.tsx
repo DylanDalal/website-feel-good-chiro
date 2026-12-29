@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: '%s | Feel Good Chiropractic',
   },
   description:
-    'Get back to feeling good with Dr. Frankie Amarillas. Personalized chiropractic care, acupuncture, Cox decompression, sports rehabilitation, and exercise recovery in Tampa.',
+    'Tampa chiropractor Dr. Frankie Amarillas: chiropractic care, acupuncture, Cox decompression, and sports rehab on Ehrlich Road. Se habla español. 813-962-2489.',
   icons: { icon: '/favicon.png', apple: '/favicon.png' },
   robots: { index: true, follow: true },
   openGraph: {
@@ -47,7 +47,7 @@ const business = {
   availableLanguage: ['English', 'Spanish'],
   priceRange: '$$',
   currenciesAccepted: 'USD',
-  hasMap: site.directions,
+  hasMap: site.googleListing,
   geo: { '@type': 'GeoCoordinates', ...site.geo },
   openingHoursSpecification: openingHours,
   address: {
@@ -64,9 +64,10 @@ const business = {
     'Northdale',
     'Citrus Park',
     'Westchase',
+    'Town ’n’ Country',
     'Lutz',
   ],
-  sameAs: ['https://www.facebook.com/feelgoodchiro/'],
+  sameAs: ['https://www.facebook.com/feelgoodchiro/', site.googleListing],
 };
 export default function RootLayout({
   children,

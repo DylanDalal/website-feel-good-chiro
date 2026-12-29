@@ -18,8 +18,10 @@ export function PageIntro({
   return (
     <section className="page-intro">
       <div className="container">
-        <p className="eyebrow">{eyebrow}</p>
-        <h1>{title}</h1>
+        <h1>
+          <span className="eyebrow">{eyebrow}</span>{' '}
+          {title}
+        </h1>
         <p className="page-lede">{text}</p>
         {children}
       </div>
@@ -38,7 +40,7 @@ export function CareLinks({
   return (
     <div className="care-link-grid">
       {pages.map((page, i) => (
-        <a href={`${base}/${page.slug}`} className="care-link" key={page.slug}>
+        <a href={`${base}/${page.slug}/`} className="care-link" key={page.slug}>
           <span className="care-number">{String(i + 1).padStart(2, '0')}</span>
           <h3>{page.label}</h3>
           <p>{page.description.replace(/ in Tampa(, FL)?/g, '')}</p>
@@ -64,7 +66,7 @@ const asideCopy = {
     text: 'Tell us what’s been bothering you. We’ll help you understand where to start.',
     book: 'Book a visit',
     expect: 'What to expect',
-    expectHref: '/new-patients',
+    expectHref: '/new-patients/',
     role: 'Chiropractor · Tampa, FL',
   },
   es: {
@@ -73,7 +75,7 @@ const asideCopy = {
     text: 'Cuéntenos qué le ha estado molestando. Le ayudaremos a entender por dónde empezar.',
     book: 'Reservar una cita',
     expect: 'Qué esperar',
-    expectHref: '/es/nuevos-pacientes',
+    expectHref: '/es/nuevos-pacientes/',
     role: 'Quiropráctico · Tampa, FL',
   },
 };
