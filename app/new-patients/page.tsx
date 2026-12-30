@@ -81,8 +81,8 @@ export default function NewPatients() {
             </h2>
             <Photo
               className="visit-photo"
-              src="/images/chiropractic-consultation.jpg"
-              alt="A relaxed conversation between a clinician and patient"
+              src="/images/treatment-room.jpg"
+              alt="Dr. Frankie Amarillas in his Tampa treatment room"
               width={1200}
               height={800}
             />

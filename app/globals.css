@@ -390,7 +390,7 @@ h1 > .eyebrow {
   border-radius: 49% 49% 44% 44%;
 }
 .portrait-main img {
-  object-position: 85% center;
+  object-position: 15% center;
 }
 .portrait-small {
   left: -20px;
@@ -402,7 +402,7 @@ h1 > .eyebrow {
   transform: rotate(-7deg);
 }
 .portrait-small img {
-  object-position: 53% center;
+  object-position: 50% center;
 }
 .photo-label {
   position: absolute;
@@ -1186,6 +1186,12 @@ h1 > .eyebrow {
   background: #ffafcc22;
   pointer-events: none;
 }
+.photo-caption {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  text-align: center;
+  color: var(--muted);
+}
 .content-layout {
   display: grid;
   grid-template-columns: minmax(0, 760px) minmax(270px, 340px);
@@ -1558,6 +1564,7 @@ h1 > .eyebrow {
   width: 100%;
   aspect-ratio: 2.25;
   object-fit: cover;
+  object-position: center 20%;
 }
 .article-opening {
   font-size: 1.125rem;

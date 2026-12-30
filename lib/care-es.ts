@@ -1,20 +1,43 @@
 import type { CarePage } from './care';
-const consulta = {
-  image: '/images/chiropractic-consultation.jpg',
-  imageAlt: 'Un quiropráctico y una paciente conversando sobre su cuidado',
+const tratamiento = {
+  image: '/images/back-treatment.jpg',
+  imageAlt:
+    'El Dr. Frankie Amarillas tratando la espalda de un paciente en Tampa',
+  imagePosition: '22% center',
 };
-const actividad = {
-  image: '/images/active-tampa-couple.jpg',
-  imageAlt: 'Dos adultos disfrutando de una caminata soleada',
+const manos = {
+  image: '/images/hands-on-back.jpg',
+  imageAlt:
+    'Las manos del Dr. Frankie sobre la espalda de un paciente durante el tratamiento',
+  imagePosition: '30% center',
+};
+const espaldaAlta = {
+  image: '/images/upper-back-treatment.jpg',
+  imageAlt:
+    'El Dr. Frankie Amarillas trabajando la parte alta de la espalda de un paciente',
+  imagePosition: '62% center',
+};
+const ejercicio = {
+  image: '/images/rehab-straps.jpg',
+  imageAlt:
+    'El Dr. Frankie Amarillas haciendo ejercicio con correas de suspensión',
+};
+const consultorio = {
+  image: '/images/treatment-room.jpg',
+  imageAlt: 'El Dr. Frankie Amarillas en su sala de tratamiento en Tampa',
+  imagePosition: '75% center',
+};
+const instrumento = {
+  image: '/images/soft-tissue-tool.jpg',
+  imageAlt:
+    'El Dr. Frankie usando un instrumento de tejidos blandos en la nuca de un paciente',
+  imagePosition: '58% center',
+  imageCaption: 'Técnica de tejidos blandos con instrumento en el cuello.',
 };
 const sauna = {
   image: '/images/infrared-sauna.jpg',
   imageAlt: 'El sauna infrarrojo de Feel Good Chiropractic en Tampa',
   imagePosition: 'right center',
-};
-const movimiento = {
-  image: '/images/shoulder-mobility.jpg',
-  imageAlt: 'Evaluación manual del movimiento del hombro',
 };
 export const carePagesEs: CarePage[] = [
   {
@@ -27,7 +50,7 @@ export const carePagesEs: CarePage[] = [
       'Cuidado quiropráctico personalizado en Tampa con el Dr. Frankie Amarillas: evaluación, tratamiento manual y rehabilitación. Se habla español.',
     intro:
       'Una espalda adolorida. Un cuello rígido. Algo que ya no se mueve como antes. En Feel Good Chiropractic, su cita empieza con lo que usted siente y con aquello a lo que quiere volver.',
-    ...consulta,
+    ...tratamiento,
     sections: [
       {
         heading: 'Sus metas forman parte del plan.',
@@ -96,7 +119,7 @@ export const carePagesEs: CarePage[] = [
       'Conozca la acupuntura en Tampa con el Dr. Frankie Amarillas, acupunturista certificado: qué esperar y cómo puede encajar en su plan de cuidado.',
     intro:
       '¿Tiene curiosidad por la acupuntura? No necesita saber qué esperar antes de entrar. El Dr. Frankie conversará sus preguntas y le ayudará a decidir si tiene sentido para usted.',
-    ...consulta,
+    ...consultorio,
     sections: [
       {
         heading: 'En qué consiste la acupuntura.',
@@ -157,7 +180,7 @@ export const carePagesEs: CarePage[] = [
       'Conozca la flexión-distracción lumbar Cox en Feel Good Chiropractic en Tampa: en qué consiste la técnica y cómo se evalúa si es adecuada para usted.',
     intro:
       'Cuando el dolor de espalda interrumpe su día una y otra vez, ayuda entender las opciones que tiene delante. La flexión-distracción lumbar Cox es una de las técnicas que ofrece el Dr. Frankie.',
-    ...consulta,
+    ...tratamiento,
     sections: [
       {
         heading: '¿Qué es la flexión-distracción Cox?',
@@ -212,7 +235,7 @@ export const carePagesEs: CarePage[] = [
       'Quiropráctica deportiva y rehabilitación funcional en Tampa con el Dr. Frankie Amarillas, Practicante Quiropráctico Deportivo Certificado.',
     intro:
       'Su carrera de la mañana. Una ronda de golf. El próximo entrenamiento. Ya sea que la actividad sea su rutina o su escape de fin de semana, sus metas ayudan a dar forma a su plan de recuperación.',
-    ...actividad,
+    ...ejercicio,
     sections: [
       {
         heading: 'No hace falta ser profesional.',
@@ -358,7 +381,7 @@ export const carePagesEs: CarePage[] = [
       'Conozca las técnicas de tejidos blandos asistidas por instrumento, el tratamiento de pin-and-stretch y la rehabilitación en Feel Good Chiropractic en Tampa.',
     intro:
       'A veces la conversación empieza con un hombro tenso, una espalda cansada o un movimiento que se siente limitado. El cuidado de tejidos blandos puede ser una parte de entender y atender esas preocupaciones.',
-    ...movimiento,
+    ...instrumento,
     sections: [
       {
         heading: 'Una mirada más cercana al movimiento.',
@@ -406,7 +429,7 @@ export const carePagesEs: CarePage[] = [
       '¿Dolor de espalda baja, media o alta? El Dr. Frankie Amarillas, quiropráctico en Tampa, le examina y le explica sus opciones en español. Llame al 813-962-2489.',
     intro:
       'Levantarse de la cama, pasar el día sentado en el trabajo, recoger algo del piso: con dolor de espalda, lo de siempre se vuelve difícil. Empecemos por lo que ha cambiado para usted.',
-    ...consulta,
+    ...tratamiento,
     sections: [
       {
         heading: 'Su historia importa.',
@@ -463,7 +486,7 @@ export const carePagesEs: CarePage[] = [
       'Evaluación y cuidado para el dolor y la rigidez de cuello en Tampa con el Dr. Frankie Amarillas, quiropráctico que habla español. Llame al 813-962-2489.',
     intro:
       'Un cuello rígido puede acompañarle desde el escritorio hasta el camino a casa. Sea nuevo, recurrente o relacionado con una lesión, traiga la historia completa a su cita.',
-    ...movimiento,
+    ...espaldaAlta,
     sections: [
       {
         heading: 'Busquemos el patrón.',
@@ -520,7 +543,7 @@ export const carePagesEs: CarePage[] = [
       'Conozca los síntomas de la ciática y las opciones de cuidado conservador con el Dr. Frankie Amarillas en Tampa. Se habla español. Llame al 813-962-2489.',
     intro:
       'Un dolor que va de la espalda o el glúteo hacia la pierna puede hacer difícil sentarse, manejar y caminar. Una evaluación clara es el lugar para empezar.',
-    ...consulta,
+    ...manos,
     sections: [
       {
         heading: 'Qué es la ciática.',

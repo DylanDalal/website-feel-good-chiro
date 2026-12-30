@@ -17,9 +17,14 @@ const imagesDir = join(
 // width -> the largest rendered CSS width, doubled for retina where it matters.
 const PLAN = {
   'pink-gulf-sunset': [1920, 960],
-  'chiropractic-consultation': [1200, 600],
-  'shoulder-mobility': [1200, 600],
-  'active-tampa-couple': [1200, 600],
+  'back-treatment': [1200, 600],
+  'hands-on-back': [1200, 600],
+  'upper-back-treatment': [1200, 600],
+  'rehab-straps': [1200, 600],
+  'treatment-room': [1200, 600],
+  'soft-tissue-tool': [1200, 600],
+  'foam-roller': [1200, 600],
+  'kettlebell': [1200, 600],
   'infrared-sauna': [1672, 840],
   'dr-frankie': [470],
 };

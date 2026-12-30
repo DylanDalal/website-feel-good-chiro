@@ -20,8 +20,8 @@ export const articles: Article[] = [
     title: 'Care After a Car Accident: What to Know',
     category: 'Auto accidents',
     readTime: '2 min read',
-    image: '/images/chiropractic-consultation.jpg',
-    imageAlt: 'Chiropractor discussing care with a patient',
+    image: '/images/treatment-room.jpg',
+    imageAlt: 'Dr. Frankie Amarillas in his Tampa treatment room',
     description:
       'A calm, practical overview of what to do after a collision and when to seek a musculoskeletal evaluation.',
     introduction:
@@ -46,8 +46,8 @@ export const articles: Article[] = [
     title: 'A Practical Guide to Back Pain',
     category: 'Pain & mobility',
     readTime: '2 min read',
-    image: '/images/shoulder-mobility.jpg',
-    imageAlt: 'Gentle mobility assessment in a chiropractic clinic',
+    image: '/images/back-treatment.jpg',
+    imageAlt: 'Dr. Frankie Amarillas treating a patient’s back',
     description:
       'Learn how posture, daily demands, and movement patterns can contribute to back discomfort—and how a conservative plan may help.',
     introduction:
@@ -72,8 +72,8 @@ export const articles: Article[] = [
     title: 'When Headaches May Be Connected to the Neck',
     category: 'Pain & mobility',
     readTime: '2 min read',
-    image: '/images/chiropractic-consultation.jpg',
-    imageAlt: 'Patient and chiropractor talking in a bright clinic',
+    image: '/images/upper-back-treatment.jpg',
+    imageAlt: 'Dr. Frankie Amarillas working on a patient’s upper back',
     description:
       'Frequent headaches can have many causes. Here is how posture, tension, sleep, and neck movement fit into a thoughtful evaluation.',
     introduction:
@@ -98,8 +98,8 @@ export const articles: Article[] = [
     title: 'Joint Pain: Mobility, Strength, and a Conservative Plan',
     category: 'Pain & mobility',
     readTime: '2 min read',
-    image: '/images/shoulder-mobility.jpg',
-    imageAlt: 'Shoulder range-of-motion assessment',
+    image: '/images/rehab-straps.jpg',
+    imageAlt: 'Dr. Frankie Amarillas exercising with suspension straps',
     description:
       'Joint discomfort often has more than one contributor. Explore a practical approach to movement, load management, and evaluation.',
     introduction:
@@ -124,8 +124,8 @@ export const articles: Article[] = [
     title: 'Knee Pain: A Whole-Body Perspective',
     category: 'Pain & mobility',
     readTime: '2 min read',
-    image: '/images/active-tampa-couple.jpg',
-    imageAlt: 'Two adults walking outdoors',
+    image: '/images/foam-roller.jpg',
+    imageAlt: 'Dr. Frankie Amarillas using a foam roller in the exercise room',
     description:
       'The knee is affected by what happens above and below it. Learn why gait, hips, feet, and activity load all matter.',
     introduction:
@@ -150,8 +150,8 @@ export const articles: Article[] = [
     title: 'Neck Pain: Common Triggers and Better Next Steps',
     category: 'Pain & mobility',
     readTime: '2 min read',
-    image: '/images/shoulder-mobility.jpg',
-    imageAlt: 'Gentle shoulder and neck mobility work',
+    image: '/images/upper-back-treatment.jpg',
+    imageAlt: 'Dr. Frankie Amarillas working on a patient’s upper back',
     description:
       'Neck pain may be linked to posture, stress, a collision, sleep position, or an injury. Learn what a safe evaluation should consider.',
     introduction:
@@ -176,8 +176,8 @@ export const articles: Article[] = [
     title: 'Common Injuries After a Car Accident',
     category: 'Auto accidents',
     readTime: '2 min read',
-    image: '/images/chiropractic-consultation.jpg',
-    imageAlt: 'Chiropractor consulting with a patient',
+    image: '/images/hands-on-back.jpg',
+    imageAlt: 'Dr. Frankie’s hands on a patient’s back during treatment',
     description:
       'A simple guide to the symptoms that can follow a collision and why a complete assessment matters.',
     introduction:
@@ -202,8 +202,8 @@ export const articles: Article[] = [
     title: 'Common Workplace Injuries and Prevention',
     category: 'Workplace health',
     readTime: '2 min read',
-    image: '/images/shoulder-mobility.jpg',
-    imageAlt: 'Assessment of shoulder movement in a clinic',
+    image: '/images/hands-on-back.jpg',
+    imageAlt: 'Dr. Frankie’s hands on a patient’s back during treatment',
     description:
       'Repetitive motion, lifting, and prolonged positions can add up. Learn what workplace injuries often look like and how to respond.',
     introduction:
@@ -228,8 +228,8 @@ export const articles: Article[] = [
     title: 'Sports Injuries: Recovering with a Smart Plan',
     category: 'Sports & activity',
     readTime: '2 min read',
-    image: '/images/active-tampa-couple.jpg',
-    imageAlt: 'Active adults walking comfortably outdoors',
+    image: '/images/rehab-straps.jpg',
+    imageAlt: 'Dr. Frankie Amarillas exercising with suspension straps',
     description:
       'Pain and swelling are only part of the picture. Learn how a progressive plan can support a safer return to activity.',
     introduction:
@@ -254,8 +254,8 @@ export const articles: Article[] = [
     title: 'Foot and Ankle Injuries in Active People',
     category: 'Sports & activity',
     readTime: '2 min read',
-    image: '/images/active-tampa-couple.jpg',
-    imageAlt: 'Couple walking on a shaded trail',
+    image: '/images/foam-roller.jpg',
+    imageAlt: 'Dr. Frankie Amarillas using a foam roller in the exercise room',
     description:
       'Foot and ankle pain can change the way you move. Learn when rest and support may help—and when you need an evaluation.',
     introduction:
@@ -280,8 +280,8 @@ export const articles: Article[] = [
     title: 'What to Do After a Workplace Injury',
     category: 'Workplace health',
     readTime: '2 min read',
-    image: '/images/chiropractic-consultation.jpg',
-    imageAlt: 'Patient discussing a care plan with a clinician',
+    image: '/images/treatment-room.jpg',
+    imageAlt: 'Dr. Frankie Amarillas in his Tampa treatment room',
     description:
       'A step-by-step overview of reporting a work injury, seeking appropriate care, and planning a safe recovery.',
     introduction:
@@ -306,8 +306,8 @@ export const articles: Article[] = [
     title: 'What to Do After a Car Accident',
     category: 'Auto accidents',
     readTime: '2 min read',
-    image: '/images/chiropractic-consultation.jpg',
-    imageAlt: 'Chiropractor talking through next steps with a patient',
+    image: '/images/treatment-room.jpg',
+    imageAlt: 'Dr. Frankie Amarillas in his Tampa treatment room',
     description:
       'A straightforward checklist for the minutes, days, and weeks after a motor vehicle collision.',
     introduction:
@@ -332,8 +332,8 @@ export const articles: Article[] = [
     title: 'Sports Orthopedics: Staying Active with Less Guesswork',
     category: 'Sports & activity',
     readTime: '2 min read',
-    image: '/images/shoulder-mobility.jpg',
-    imageAlt: 'Shoulder movement assessment for an active adult',
+    image: '/images/kettlebell.jpg',
+    imageAlt: 'Dr. Frankie holding a kettlebell during an exercise',
     description:
       'Sports injuries involve more than pain relief. A good plan considers diagnosis, training, movement quality, and return-to-play demands.',
     introduction:

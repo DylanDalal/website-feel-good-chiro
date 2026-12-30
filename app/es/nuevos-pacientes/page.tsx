@@ -80,8 +80,8 @@ export default function NuevosPacientesEs() {
             </h2>
             <Photo
               className="visit-photo"
-              src="/images/chiropractic-consultation.jpg"
-              alt="Una conversación tranquila entre el quiropráctico y una paciente"
+              src="/images/treatment-room.jpg"
+              alt="El Dr. Frankie Amarillas en su sala de tratamiento en Tampa"
               width={1200}
               height={800}
             />
