@@ -22,7 +22,9 @@ const PLAN = {
   'upper-back-treatment': [1200, 600],
   'rehab-straps': [1200, 600],
   'treatment-room': [1200, 600],
-  'active-tampa-couple': [1200, 600],
+  'soft-tissue-tool': [1200, 600],
+  'foam-roller': [1200, 600],
+  'kettlebell': [1200, 600],
   'infrared-sauna': [1672, 840],
   'dr-frankie': [470],
 };

@@ -124,8 +124,8 @@ export const articles: Article[] = [
     title: 'Knee Pain: A Whole-Body Perspective',
     category: 'Pain & mobility',
     readTime: '2 min read',
-    image: '/images/active-tampa-couple.jpg',
-    imageAlt: 'Two adults walking outdoors',
+    image: '/images/foam-roller.jpg',
+    imageAlt: 'Dr. Frankie Amarillas using a foam roller in the exercise room',
     description:
       'The knee is affected by what happens above and below it. Learn why gait, hips, feet, and activity load all matter.',
     introduction:
@@ -254,8 +254,8 @@ export const articles: Article[] = [
     title: 'Foot and Ankle Injuries in Active People',
     category: 'Sports & activity',
     readTime: '2 min read',
-    image: '/images/active-tampa-couple.jpg',
-    imageAlt: 'Couple walking on a shaded trail',
+    image: '/images/foam-roller.jpg',
+    imageAlt: 'Dr. Frankie Amarillas using a foam roller in the exercise room',
     description:
       'Foot and ankle pain can change the way you move. Learn when rest and support may help—and when you need an evaluation.',
     introduction:
@@ -332,8 +332,8 @@ export const articles: Article[] = [
     title: 'Sports Orthopedics: Staying Active with Less Guesswork',
     category: 'Sports & activity',
     readTime: '2 min read',
-    image: '/images/rehab-straps.jpg',
-    imageAlt: 'Dr. Frankie Amarillas exercising with suspension straps',
+    image: '/images/kettlebell.jpg',
+    imageAlt: 'Dr. Frankie holding a kettlebell during an exercise',
     description:
       'Sports injuries involve more than pain relief. A good plan considers diagnosis, training, movement quality, and return-to-play demands.',
     introduction:

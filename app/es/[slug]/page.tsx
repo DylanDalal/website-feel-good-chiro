@@ -100,24 +100,29 @@ export default async function CareDetailEs({
             <p className="page-lede">{page.intro}</p>
             <BookButton>Encontremos su siguiente paso</BookButton>
           </div>
-          <figure
-            className="detail-photo"
-            style={
-              page.imagePosition
-                ? ({
-                    '--photo-position': page.imagePosition,
-                  } as React.CSSProperties)
-                : undefined
-            }
-          >
-            <Photo
-              src={page.image}
-              alt={page.imageAlt}
-              width={1200}
-              height={800}
-              priority
-            />
-          </figure>
+          <div>
+            <figure
+              className="detail-photo"
+              style={
+                page.imagePosition
+                  ? ({
+                      '--photo-position': page.imagePosition,
+                    } as React.CSSProperties)
+                  : undefined
+              }
+            >
+              <Photo
+                src={page.image}
+                alt={page.imageAlt}
+                width={1200}
+                height={800}
+                priority
+              />
+            </figure>
+            {page.imageCaption && (
+              <p className="photo-caption">{page.imageCaption}</p>
+            )}
+          </div>
         </div>
       </section>
       <div className="container content-layout">

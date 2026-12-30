@@ -27,7 +27,18 @@ const VARIANTS: Record<string, Variant> = {
     widths: [1200, 600],
     sizes: '(max-width: 850px) 92vw, 1060px',
   },
-  'active-tampa-couple': { widths: [1200, 600], sizes: '100vw' },
+  'soft-tissue-tool': {
+    widths: [1200, 600],
+    sizes: '(max-width: 850px) 92vw, 1060px',
+  },
+  'foam-roller': {
+    widths: [1200, 600],
+    sizes: '(max-width: 850px) 92vw, 1060px',
+  },
+  'kettlebell': {
+    widths: [1200, 600],
+    sizes: '(max-width: 850px) 92vw, 1060px',
+  },
   'infrared-sauna': { widths: [1672, 840], sizes: '100vw' },
   'dr-frankie': { widths: [470], sizes: '235px' },
 };

@@ -27,6 +27,13 @@ const consultorio = {
   imageAlt: 'El Dr. Frankie Amarillas en su sala de tratamiento en Tampa',
   imagePosition: '75% center',
 };
+const instrumento = {
+  image: '/images/soft-tissue-tool.jpg',
+  imageAlt:
+    'El Dr. Frankie usando un instrumento de tejidos blandos en la nuca de un paciente',
+  imagePosition: '58% center',
+  imageCaption: 'Técnica de tejidos blandos con instrumento en el cuello.',
+};
 const sauna = {
   image: '/images/infrared-sauna.jpg',
   imageAlt: 'El sauna infrarrojo de Feel Good Chiropractic en Tampa',
@@ -374,7 +381,7 @@ export const carePagesEs: CarePage[] = [
       'Conozca las técnicas de tejidos blandos asistidas por instrumento, el tratamiento de pin-and-stretch y la rehabilitación en Feel Good Chiropractic en Tampa.',
     intro:
       'A veces la conversación empieza con un hombro tenso, una espalda cansada o un movimiento que se siente limitado. El cuidado de tejidos blandos puede ser una parte de entender y atender esas preocupaciones.',
-    ...manos,
+    ...instrumento,
     sections: [
       {
         heading: 'Una mirada más cercana al movimiento.',

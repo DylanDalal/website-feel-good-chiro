@@ -1186,6 +1186,12 @@ h1 > .eyebrow {
   background: #ffafcc22;
   pointer-events: none;
 }
+.photo-caption {
+  margin-top: 12px;
+  font-size: 0.875rem;
+  text-align: center;
+  color: var(--muted);
+}
 .content-layout {
   display: grid;
   grid-template-columns: minmax(0, 760px) minmax(270px, 340px);

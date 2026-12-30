@@ -10,6 +10,8 @@ export type CarePage = {
   imageAlt: string;
   /** CSS object-position for photos whose subject is off-center. */
   imagePosition?: string;
+  /** Short line under the photo when it needs explaining. */
+  imageCaption?: string;
   sections: { heading: string; paragraphs: string[]; points?: string[] }[];
   faqs: { question: string; answer: string }[];
   related: string[];
@@ -40,9 +42,21 @@ const office = {
   imageAlt: 'Dr. Frankie Amarillas in his Tampa treatment room',
   imagePosition: '75% center',
 };
-const active = {
-  image: '/images/active-tampa-couple.jpg',
-  imageAlt: 'Two adults enjoying a walk outdoors',
+const tool = {
+  image: '/images/soft-tissue-tool.jpg',
+  imageAlt:
+    'Dr. Frankie using a soft tissue instrument on the back of a patient’s neck',
+  imagePosition: '58% center',
+  imageCaption: 'Instrument-assisted soft tissue work on the neck.',
+};
+const roller = {
+  image: '/images/foam-roller.jpg',
+  imageAlt: 'Dr. Frankie Amarillas using a foam roller in the exercise room',
+  imagePosition: '30% center',
+};
+const kettlebell = {
+  image: '/images/kettlebell.jpg',
+  imageAlt: 'Dr. Frankie holding a kettlebell during an exercise',
 };
 const sauna = {
   image: '/images/infrared-sauna.jpg',
@@ -382,7 +396,7 @@ export const carePages: CarePage[] = [
       'Learn about instrument-assisted soft tissue techniques, pin-and-stretch treatment, and rehabilitation at Feel Good Chiropractic in Tampa.',
     intro:
       'Sometimes the conversation starts with a tight shoulder, a tired back, or a movement that feels restricted. Soft tissue care may be one part of understanding and addressing those concerns.',
-    ...handsOn,
+    ...tool,
     sections: [
       {
         heading: 'A closer look at movement.',
@@ -601,7 +615,7 @@ export const carePages: CarePage[] = [
       'Discuss knee pain, movement, and conservative rehabilitation with Dr. Frankie Amarillas at Feel Good Chiropractic in Tampa.',
     intro:
       'Your knees do a lot of everyday work. If walking, getting up, or returning to exercise has become uncomfortable, let’s talk about what is getting in the way.',
-    ...active,
+    ...roller,
     sections: [
       {
         heading: 'Start with the activity that hurts.',
@@ -697,7 +711,7 @@ export const carePages: CarePage[] = [
       'Talk with Dr. Frankie Amarillas about joint, hip, and movement concerns in Tampa and whether conservative chiropractic care is appropriate.',
     intro:
       'Joint discomfort can change how you work, exercise, and relax. A conversation about where it hurts—and what you are missing—is a useful first step.',
-    ...rehab,
+    ...kettlebell,
     sections: [
       {
         heading: 'Look at the whole picture.',
@@ -750,7 +764,7 @@ export const carePages: CarePage[] = [
       'Discuss foot and ankle pain, footwear, walking patterns, and rehabilitation with Feel Good Chiropractic in Tampa.',
     intro:
       'When every step reminds you something is wrong, even a short walk can feel like a lot. Bring your questions about foot, heel, or ankle discomfort.',
-    ...active,
+    ...roller,
     sections: [
       {
         heading: 'What happens when you take a step?',
