@@ -63,8 +63,8 @@ export default function Home() {
           <div className="hero-portraits">
             <div className="portrait-main pink-photo">
               <Photo
-                src="/images/chiropractic-consultation.jpg"
-                alt="A chiropractor listening to a patient during a consultation"
+                src="/images/back-treatment.jpg"
+                alt="Dr. Frankie Amarillas treating a patient’s back in his Tampa office"
                 width={1200}
                 height={800}
                 priority
@@ -72,8 +72,8 @@ export default function Home() {
             </div>
             <div className="portrait-small pink-photo">
               <Photo
-                src="/images/shoulder-mobility.jpg"
-                alt="Hands-on shoulder movement assessment"
+                src="/images/rehab-straps.jpg"
+                alt="Dr. Frankie exercising with suspension straps"
                 width={1200}
                 height={800}
               />

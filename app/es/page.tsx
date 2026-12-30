@@ -78,8 +78,8 @@ export default function HomeEs() {
           <div className="hero-portraits">
             <div className="portrait-main pink-photo">
               <Photo
-                src="/images/chiropractic-consultation.jpg"
-                alt="Un quiropráctico escuchando a una paciente durante una consulta en Tampa"
+                src="/images/back-treatment.jpg"
+                alt="El Dr. Frankie Amarillas tratando la espalda de un paciente en su consultorio de Tampa"
                 width={1200}
                 height={800}
                 priority
@@ -87,8 +87,8 @@ export default function HomeEs() {
             </div>
             <div className="portrait-small pink-photo">
               <Photo
-                src="/images/shoulder-mobility.jpg"
-                alt="Evaluación manual del movimiento del hombro"
+                src="/images/rehab-straps.jpg"
+                alt="El Dr. Frankie haciendo ejercicio con correas de suspensión"
                 width={1200}
                 height={800}
               />

@@ -7,13 +7,25 @@ type Variant = { widths: number[]; sizes: string };
 // Keyed by basename; widths must match scripts/optimize-images.mjs.
 const VARIANTS: Record<string, Variant> = {
   'pink-gulf-sunset': { widths: [1920, 960], sizes: '100vw' },
-  'chiropractic-consultation': {
+  'back-treatment': {
     widths: [1200, 600],
     sizes: '(max-width: 850px) 92vw, 600px',
   },
-  'shoulder-mobility': {
+  'hands-on-back': {
     widths: [1200, 600],
-    sizes: '(max-width: 850px) 50vw, 300px',
+    sizes: '(max-width: 850px) 92vw, 1060px',
+  },
+  'upper-back-treatment': {
+    widths: [1200, 600],
+    sizes: '(max-width: 850px) 92vw, 1060px',
+  },
+  'rehab-straps': {
+    widths: [1200, 600],
+    sizes: '(max-width: 850px) 92vw, 1060px',
+  },
+  'treatment-room': {
+    widths: [1200, 600],
+    sizes: '(max-width: 850px) 92vw, 1060px',
   },
   'active-tampa-couple': { widths: [1200, 600], sizes: '100vw' },
   'infrared-sauna': { widths: [1672, 840], sizes: '100vw' },

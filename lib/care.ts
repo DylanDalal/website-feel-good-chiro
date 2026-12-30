@@ -15,13 +15,30 @@ export type CarePage = {
   related: string[];
   source?: { label: string; url: string };
 };
-const consultation = {
-  image: '/images/chiropractic-consultation.jpg',
-  imageAlt: 'A chiropractor and patient discussing care',
+const treatment = {
+  image: '/images/back-treatment.jpg',
+  imageAlt:
+    'Dr. Frankie Amarillas treating a patient’s back at Feel Good Chiropractic in Tampa',
+  imagePosition: '22% center',
 };
-const movement = {
-  image: '/images/shoulder-mobility.jpg',
-  imageAlt: 'A clinician assessing shoulder movement',
+const handsOn = {
+  image: '/images/hands-on-back.jpg',
+  imageAlt: 'Dr. Frankie’s hands on a patient’s back during treatment',
+  imagePosition: '30% center',
+};
+const upperBack = {
+  image: '/images/upper-back-treatment.jpg',
+  imageAlt: 'Dr. Frankie Amarillas working on a patient’s upper back',
+  imagePosition: '62% center',
+};
+const rehab = {
+  image: '/images/rehab-straps.jpg',
+  imageAlt: 'Dr. Frankie Amarillas exercising with suspension straps',
+};
+const office = {
+  image: '/images/treatment-room.jpg',
+  imageAlt: 'Dr. Frankie Amarillas in his Tampa treatment room',
+  imagePosition: '75% center',
 };
 const active = {
   image: '/images/active-tampa-couple.jpg',
@@ -43,7 +60,7 @@ export const carePages: CarePage[] = [
       'Explore personalized chiropractic care in Tampa with Dr. Frankie Amarillas, including assessment, hands-on treatment, and rehabilitation.',
     intro:
       'An aching back. A stiff neck. Something that just doesn’t move like it used to. At Feel Good Chiropractic, your appointment starts with what you’re feeling—and what you want to get back to.',
-    ...consultation,
+    ...treatment,
     sections: [
       {
         heading: 'Your goals belong in the plan.',
@@ -118,7 +135,7 @@ export const carePages: CarePage[] = [
       'Learn about acupuncture in Tampa with certified acupuncturist Dr. Frankie Amarillas, what to expect, and how it may fit your care plan.',
     intro:
       'Curious about acupuncture? You don’t have to know what to expect before you walk in. Dr. Frankie will talk through your questions and help you decide whether it makes sense for you.',
-    ...consultation,
+    ...office,
     sections: [
       {
         heading: 'What acupuncture involves.',
@@ -175,7 +192,7 @@ export const carePages: CarePage[] = [
       'Explore Cox lumbar flexion-distraction at Feel Good Chiropractic in Tampa. Learn what the technique involves and how suitability is assessed.',
     intro:
       'When back pain keeps interrupting your day, it helps to understand the choices in front of you. Cox lumbar flexion-distraction is one of the techniques Dr. Frankie offers.',
-    ...consultation,
+    ...treatment,
     sections: [
       {
         heading: 'What is Cox flexion-distraction?',
@@ -228,7 +245,7 @@ export const carePages: CarePage[] = [
       'Sports chiropractic and functional rehabilitation in Tampa with Dr. Frankie Amarillas, a Certified Chiropractic Sports Practitioner.',
     intro:
       'Your morning run. A round of golf. The next workout. Whether activity is your routine or your weekend escape, your goals help shape your recovery plan.',
-    ...active,
+    ...rehab,
     sections: [
       {
         heading: 'You don’t need to be a pro.',
@@ -365,7 +382,7 @@ export const carePages: CarePage[] = [
       'Learn about instrument-assisted soft tissue techniques, pin-and-stretch treatment, and rehabilitation at Feel Good Chiropractic in Tampa.',
     intro:
       'Sometimes the conversation starts with a tight shoulder, a tired back, or a movement that feels restricted. Soft tissue care may be one part of understanding and addressing those concerns.',
-    ...movement,
+    ...handsOn,
     sections: [
       {
         heading: 'A closer look at movement.',
@@ -413,7 +430,7 @@ export const carePages: CarePage[] = [
       'Discuss lower, middle, or upper back pain with Tampa chiropractor Dr. Frankie Amarillas. Explore assessment, conservative care, and rehabilitation.',
     intro:
       'Getting out of bed, sitting through work, picking something up—back pain can make ordinary things feel like a project. Let’s start with what has changed for you.',
-    ...consultation,
+    ...treatment,
     sections: [
       {
         heading: 'The story matters.',
@@ -470,7 +487,7 @@ export const carePages: CarePage[] = [
       'Explore care for neck pain and stiffness in Tampa, including a careful assessment, movement guidance, and personalized chiropractic options.',
     intro:
       'A stiff neck can follow you from your desk to your drive home. Whether it is new, recurring, or linked to an injury, bring the whole story to your appointment.',
-    ...movement,
+    ...upperBack,
     sections: [
       {
         heading: 'Look at the pattern.',
@@ -527,7 +544,7 @@ export const carePages: CarePage[] = [
       'Learn about sciatica symptoms and conservative care options with Dr. Frankie Amarillas in Tampa, including when urgent evaluation is needed.',
     intro:
       'Pain that travels from the back or buttock into a leg can make sitting, driving, and walking difficult. A clear assessment is the place to start.',
-    ...consultation,
+    ...handsOn,
     sections: [
       {
         heading: 'What people mean by sciatica.',
@@ -632,7 +649,7 @@ export const carePages: CarePage[] = [
       'Explore assessment and conservative care for shoulder pain in Tampa, including mobility, soft tissue techniques, and functional rehabilitation.',
     intro:
       'Reaching overhead, getting dressed, lifting at the gym—shoulder discomfort can interrupt all of them. Your symptoms and the way they affect you guide the conversation.',
-    ...movement,
+    ...rehab,
     sections: [
       {
         heading: 'Tell us what has changed.',
@@ -680,7 +697,7 @@ export const carePages: CarePage[] = [
       'Talk with Dr. Frankie Amarillas about joint, hip, and movement concerns in Tampa and whether conservative chiropractic care is appropriate.',
     intro:
       'Joint discomfort can change how you work, exercise, and relax. A conversation about where it hurts—and what you are missing—is a useful first step.',
-    ...movement,
+    ...rehab,
     sections: [
       {
         heading: 'Look at the whole picture.',
