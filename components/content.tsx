@@ -92,7 +92,7 @@ export function AppointmentAside({ lang = 'en' }: { lang?: Locale }) {
       </a>
       <div className="aside-doctor">
         <Photo
-          src="/images/dr-frankie.jpg"
+          src="/images/dr-frankie-headshot.jpg"
           alt="Dr. Frankie Amarillas"
           width={235}
           height={313}

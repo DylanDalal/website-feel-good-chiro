@@ -43,7 +43,7 @@ export default function AboutEs() {
           </div>
           <figure className="real-portrait">
             <Photo
-              src="/images/dr-frankie.jpg"
+              src="/images/dr-frankie-headshot.jpg"
               alt="Dr. Frankie Amarillas, doctor en quiropráctica"
               width={235}
               height={313}

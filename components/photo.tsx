@@ -40,7 +40,7 @@ const VARIANTS: Record<string, Variant> = {
     sizes: '(max-width: 850px) 92vw, 1060px',
   },
   'infrared-sauna': { widths: [1672, 840], sizes: '100vw' },
-  'dr-frankie': { widths: [470], sizes: '235px' },
+  'dr-frankie-headshot': { widths: [470], sizes: '235px' },
 };
 
 function srcSet(name: string, widths: number[], ext: string) {

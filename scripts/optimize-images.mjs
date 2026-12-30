@@ -26,7 +26,7 @@ const PLAN = {
   'foam-roller': [1200, 600],
   'kettlebell': [1200, 600],
   'infrared-sauna': [1672, 840],
-  'dr-frankie': [470],
+  'dr-frankie-headshot': [470],
 };
 
 const kb = (n) => `${Math.round(n / 1024)}kb`;
