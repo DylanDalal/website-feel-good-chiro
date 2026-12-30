@@ -34,7 +34,7 @@ export const person = {
     '@type': 'EducationalOccupationalCredential',
     name,
   })),
-  image: `${site.url}/images/dr-frankie.jpg`,
+  image: `${site.url}/images/dr-frankie-headshot.jpg`,
   url: `${site.url}/about-us/`,
 };
 export default function About() {
@@ -58,7 +58,7 @@ export default function About() {
           </div>
           <figure className="real-portrait">
             <Photo
-              src="/images/dr-frankie.jpg"
+              src="/images/dr-frankie-headshot.jpg"
               alt="Dr. Frankie Amarillas, Doctor of Chiropractic"
               width={235}
               height={313}

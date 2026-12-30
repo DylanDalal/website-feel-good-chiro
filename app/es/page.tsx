@@ -144,7 +144,7 @@ export default function HomeEs() {
         <div className="container home-doctor-grid">
           <figure className="real-portrait">
             <Photo
-              src="/images/dr-frankie.jpg"
+              src="/images/dr-frankie-headshot.jpg"
               alt="Dr. Frankie Amarillas, quiropráctico en Tampa"
               width={235}
               height={313}

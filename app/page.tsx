@@ -148,7 +148,7 @@ export default function Home() {
         <div className="container home-doctor-grid">
           <figure className="real-portrait">
             <Photo
-              src="/images/dr-frankie.jpg"
+              src="/images/dr-frankie-headshot.jpg"
               alt="Dr. Frankie Amarillas, Tampa chiropractor"
               width={235}
               height={313}

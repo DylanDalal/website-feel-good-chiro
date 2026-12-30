@@ -87,6 +87,7 @@ await writeFile(
 // 3b. vinext's _headers only covers content-hashed /_next/static. Images and the
 //     favicon are un-hashed but effectively immutable between deploys, so give
 //     them a long TTL too (Lighthouse flags anything short as inefficient).
+//     Browsers keep an image for 30 days, so give a changed photo a new file name.
 const headers = await readFile(join(outDir, '_headers'), 'utf8').catch(
   () => '',
 );
