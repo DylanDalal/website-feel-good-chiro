@@ -57,6 +57,7 @@ const roller = {
 const kettlebell = {
   image: '/images/kettlebell.jpg',
   imageAlt: 'Dr. Frankie holding a kettlebell during an exercise',
+  imagePosition: '5% center',
 };
 const sauna = {
   image: '/images/infrared-sauna.jpg',
